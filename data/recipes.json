@@ -16637,5 +16637,443 @@
       "en": "The honey is added near the end to prevent it from burning. Works well alongside fish, mash and buttery sauces.",
       "zh": "蜜糖最後才加入，避免燒焦；適合配魚、薯蓉及牛油醬汁。"
     }
+  },
+  {
+    "id": "japanese-simmered-octopus-daikon",
+    "title": {
+      "en": "Japanese simmered octopus with daikon",
+      "zh": "日式醬煮章魚白蘿蔔（たこの煮物）"
+    },
+    "cuisine": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "type": {
+      "en": "Main / side",
+      "zh": "主菜／小菜"
+    },
+    "baseServings": 3,
+    "minutes": 60,
+    "added": "2026-11-29",
+    "tags": [
+      "octopus",
+      "daikon",
+      "simmered",
+      "soy",
+      "mirin",
+      "izakaya",
+      "seafood"
+    ],
+    "image": "assets/photos/seafood.jpg",
+    "ingredients": [
+      {
+        "name": {
+          "en": "Octopus, thawed",
+          "zh": "章魚（解凍）"
+        },
+        "amount": "400 g"
+      },
+      {
+        "name": {
+          "en": "Daikon, cut into 2 cm rounds",
+          "zh": "白蘿蔔（切約2厘米厚）"
+        },
+        "amount": "250–300 g"
+      },
+      {
+        "name": {
+          "en": "Water or light kombu dashi",
+          "zh": "水或淡昆布 dashi"
+        },
+        "amount": "400 ml"
+      },
+      {
+        "name": {
+          "en": "Japanese soy sauce",
+          "zh": "日式醬油"
+        },
+        "amount": "3 tbsp"
+      },
+      {
+        "name": {
+          "en": "Mirin",
+          "zh": "味醂"
+        },
+        "amount": "3 tbsp"
+      },
+      {
+        "name": {
+          "en": "Sake",
+          "zh": "清酒"
+        },
+        "amount": "3 tbsp"
+      },
+      {
+        "name": {
+          "en": "Sugar",
+          "zh": "糖"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Ginger, sliced",
+          "zh": "薑（切片）"
+        },
+        "amount": "4–5 slices"
+      },
+      {
+        "name": {
+          "en": "Kombu, optional",
+          "zh": "昆布（可選）"
+        },
+        "amount": "1 small piece"
+      },
+      {
+        "name": {
+          "en": "Spring onion, for garnish",
+          "zh": "蔥（裝飾）"
+        },
+        "amount": "1"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "en": "Tenderise the octopus if raw",
+          "zh": "如章魚是生的，先煮至柔軟"
+        },
+        "en": "If the octopus is raw, salt-rub and rinse it, dip the tentacles into boiling water three times to curl, then gently simmer with ginger until tender (often 20–40 minutes or longer depending on size). If it is already cooked and tender, skip this step. ",
+        "zh": "如章魚是生的，先用鹽搓洗及沖淨，觸鬚浸入滾水三次令其捲曲，再與薑以小火煮至柔軟（通常20–40分鐘或更長，視乎大小）。如已熟且柔軟，跳過此步。"
+      },
+      {
+        "title": {
+          "en": "Pre-cook the daikon",
+          "zh": "預煮白蘿蔔"
+        },
+        "en": "Simmer the daikon rounds in water for 10–15 minutes until about three-quarters tender. Drain.",
+        "zh": "白蘿蔔切約2厘米厚，放入水中煮10–15分鐘至約七成熟，瀝乾。"
+      },
+      {
+        "title": {
+          "en": "Make the simmering sauce",
+          "zh": "調煮汁"
+        },
+        "en": "In a pot combine water or dashi, soy sauce, mirin, sake, sugar and ginger. Bring to a gentle simmer.",
+        "zh": "鍋中加入水或昆布 dashi、醬油、味醂、清酒、糖及薑片，煮至微滾。"
+      },
+      {
+        "title": {
+          "en": "Simmer octopus and daikon",
+          "zh": "章魚及白蘿蔔慢煮入味"
+        },
+        "en": "Cut tender octopus into large bite-size pieces. Add it and the daikon to the sauce. Cover with a drop lid or parchment cartouche and gently simmer: about 10–15 minutes for already-cooked octopus, or 20–30 minutes for raw octopus that was pre-tenderised. Keep the liquid at a gentle simmer, not a hard boil.",
+        "zh": "柔軟章魚切大件，與白蘿蔔一同放入煮汁。用落蓋或烘焙紙蓋住食材表面，小火慢煮：已熟章魚約10–15分鐘；生章魚已預煮至柔軟則約20–30分鐘。保持微滾，不要大滾。"
+      },
+      {
+        "title": {
+          "en": "Reduce and serve",
+          "zh": "收汁上碟"
+        },
+        "en": "Remove the cover and simmer for about 5 minutes to lightly reduce the sauce. Serve octopus and daikon with a little sauce spooned over and spring onion.",
+        "zh": "取走落蓋，再煮約5分鐘讓醬汁略為濃縮。章魚及白蘿蔔上碟，淋少量煮汁並撒蔥。"
+      }
+    ],
+    "notes": {
+      "en": "Use gentle heat to keep the octopus tender. If the package says cooked whole, do not boil it for a long pre-cooking period; simply simmer it briefly in the sauce. The daikon absorbs the sweet-savoury broth.",
+      "zh": "保持小火可避免章魚變韌。如果包裝標示已熟，毋須長時間預煮，只需短時間醬煮入味。白蘿蔔會吸收甜鹹煮汁。"
+    }
+  },
+  {
+    "id": "kombu-miso-udon",
+    "title": {
+      "en": "Kombu miso udon with mushrooms & wakame",
+      "zh": "昆布味噌烏冬（菇菌海帶）"
+    },
+    "cuisine": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "type": {
+      "en": "Soup / noodles",
+      "zh": "湯麵"
+    },
+    "baseServings": 3,
+    "minutes": 25,
+    "added": "2026-11-29",
+    "tags": [
+      "udon",
+      "miso",
+      "kombu",
+      "wakame",
+      "mushrooms",
+      "soup",
+      "vegetarian"
+    ],
+    "image": "assets/photos/noodles.jpg",
+    "ingredients": [
+      {
+        "name": {
+          "en": "Water",
+          "zh": "水"
+        },
+        "amount": "1 L"
+      },
+      {
+        "name": {
+          "en": "Dried kombu",
+          "zh": "乾昆布"
+        },
+        "amount": "10–15 g"
+      },
+      {
+        "name": {
+          "en": "Udon noodles",
+          "zh": "烏冬"
+        },
+        "amount": "600 g"
+      },
+      {
+        "name": {
+          "en": "Miso",
+          "zh": "味噌"
+        },
+        "amount": "2½–3 tbsp"
+      },
+      {
+        "name": {
+          "en": "Mirin",
+          "zh": "味醂"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Japanese soy sauce, optional",
+          "zh": "日式醬油（可選）"
+        },
+        "amount": "1 tsp"
+      },
+      {
+        "name": {
+          "en": "Shiitake mushrooms, sliced",
+          "zh": "香菇（切片）"
+        },
+        "amount": "3–4"
+      },
+      {
+        "name": {
+          "en": "Shimeji mushrooms, separated",
+          "zh": "鴻喜菇（拆開）"
+        },
+        "amount": "100 g"
+      },
+      {
+        "name": {
+          "en": "Dried wakame, rehydrated",
+          "zh": "乾海帶（浸發）"
+        },
+        "amount": "5 g"
+      },
+      {
+        "name": {
+          "en": "Spring onions, sliced",
+          "zh": "蔥（切粒）"
+        },
+        "amount": "2–3"
+      },
+      {
+        "name": {
+          "en": "Eggs, optional",
+          "zh": "雞蛋（可選）"
+        },
+        "amount": "3"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "en": "Make kombu dashi",
+          "zh": "煮昆布 dashi"
+        },
+        "en": "Wipe the kombu gently with a damp cloth. Soak it in 1 litre of cold water for 30 minutes, then slowly heat. Remove the kombu when small bubbles appear and the water is around 80–90°C; do not boil it hard.",
+        "zh": "昆布用濕布輕輕抹乾淨，放入1公升冷水浸30分鐘，再慢慢加熱。水約80–90°C、開始出細泡時取出昆布，不要大滾。"
+      },
+      {
+        "title": {
+          "en": "Cook the mushrooms",
+          "zh": "煮菇菌"
+        },
+        "en": "Add shiitake and shimeji to the kombu broth and simmer gently for 3–5 minutes.",
+        "zh": "昆布湯加入香菇及鴻喜菇，小火煮3–5分鐘。"
+      },
+      {
+        "title": {
+          "en": "Season with miso",
+          "zh": "加入味噌調味"
+        },
+        "en": "Add mirin and optional soy sauce. Turn off the heat or reduce it to very low, then dissolve the miso into the broth. Taste and adjust with a little more miso if needed; avoid boiling after adding miso.",
+        "zh": "加入味醂及可選醬油。熄火或轉極細火，將味噌溶入湯中。試味後可少量補味噌；加入味噌後避免大滾。"
+      },
+      {
+        "title": {
+          "en": "Prepare wakame and udon",
+          "zh": "浸發海帶及煮烏冬"
+        },
+        "en": "Rehydrate the dried wakame and drain. Cook the udon separately according to the package until hot and tender, then drain.",
+        "zh": "乾海帶浸發後瀝乾。烏冬按包裝另鍋煮至熱透及彈牙，再瀝乾。"
+      },
+      {
+        "title": {
+          "en": "Assemble and serve",
+          "zh": "組合上碗"
+        },
+        "en": "Divide udon among bowls. Ladle in the miso-kombu broth and mushrooms, add wakame, and finish with spring onion. Add an optional cooked egg.",
+        "zh": "烏冬分入碗，加入味噌昆布湯及菇菌，再放海帶，最後撒蔥。可另加熟蛋。"
+      }
+    ],
+    "notes": {
+      "en": "Keep the broth relatively light if serving with rich or strongly seasoned dishes. Cooking noodles separately prevents them from absorbing too much soup.",
+      "zh": "如同時配濃味主菜，湯底宜調淡。烏冬另煮可避免吸乾湯汁。"
+    }
+  },
+  {
+    "id": "tsuyu-chawanmushi-shrimp-chicken",
+    "title": {
+      "en": "Tsuyu chawanmushi with shrimp, chicken & shiitake",
+      "zh": "Tsuyu 蝦雞香菇茶碗蒸（4蛋大份）"
+    },
+    "cuisine": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "type": {
+      "en": "Steamed dish",
+      "zh": "蒸物"
+    },
+    "baseServings": 3,
+    "minutes": 30,
+    "added": "2026-11-29",
+    "tags": [
+      "chawanmushi",
+      "egg",
+      "tsuyu",
+      "shrimp",
+      "chicken",
+      "shiitake",
+      "steamed"
+    ],
+    "image": "assets/photos/seafood.jpg",
+    "ingredients": [
+      {
+        "name": {
+          "en": "Eggs",
+          "zh": "雞蛋"
+        },
+        "amount": "4"
+      },
+      {
+        "name": {
+          "en": "Morita tsuyu",
+          "zh": "盛田 Tsuyu"
+        },
+        "amount": "40 g"
+      },
+      {
+        "name": {
+          "en": "Water or light kombu dashi",
+          "zh": "水或淡昆布 dashi"
+        },
+        "amount": "367 g"
+      },
+      {
+        "name": {
+          "en": "Chicken, diced",
+          "zh": "雞肉（切細粒）"
+        },
+        "amount": "120–150 g"
+      },
+      {
+        "name": {
+          "en": "Prawns, peeled and deveined",
+          "zh": "蝦（去殼去腸）"
+        },
+        "amount": "6"
+      },
+      {
+        "name": {
+          "en": "Shiitake mushrooms, thinly sliced",
+          "zh": "香菇（切薄片）"
+        },
+        "amount": "3"
+      },
+      {
+        "name": {
+          "en": "Extra tsuyu for chicken marinade",
+          "zh": "醃雞肉用 Tsuyu"
+        },
+        "amount": "½ tsp"
+      },
+      {
+        "name": {
+          "en": "Fish cake or crab stick, optional",
+          "zh": "魚板或蟹柳（可選）"
+        },
+        "amount": "a little"
+      },
+      {
+        "name": {
+          "en": "Spring onion, garnish",
+          "zh": "蔥（裝飾）"
+        },
+        "amount": "a little"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "en": "Prepare the fillings",
+          "zh": "準備配料"
+        },
+        "en": "Dice the chicken and marinate with about ½ teaspoon tsuyu for 10 minutes. Pan-fry with a little oil until the outside is cooked and it is about three-quarters done. Keep the prawns raw and slice the shiitake thinly.",
+        "zh": "雞肉切細粒，用約½細匙 Tsuyu 醃10分鐘，再用少量油煎至表面熟、約七至八成熟。蝦保持生，香菇切薄片。"
+      },
+      {
+        "title": {
+          "en": "Mix the custard",
+          "zh": "調蛋液"
+        },
+        "en": "Gently beat the eggs without whipping in air. Mix in 40 g tsuyu and 367 g water or light kombu dashi. Strain through a fine sieve once or twice.",
+        "zh": "雞蛋輕輕打散，避免打入太多空氣。加入40g Tsuyu及367g水或淡昆布 dashi，輕輕混合後過篩1–2次。"
+      },
+      {
+        "title": {
+          "en": "Fill the cups",
+          "zh": "入碗"
+        },
+        "en": "Place chicken, prawns, shiitake and optional fish cake in three heatproof cups. Pour in the egg mixture to about 80% full. Skim any surface bubbles.",
+        "zh": "三個耐熱茶碗放入雞肉、蝦、香菇及可選魚板，倒入蛋液至約八成滿，撇走表面泡沫。"
+      },
+      {
+        "title": {
+          "en": "Steam gently",
+          "zh": "細火蒸"
+        },
+        "en": "Bring the steamer water to a boil, place the cups inside and reduce to low heat. Steam for about 18–25 minutes depending on cup depth. Leave a small gap in the lid or wrap it with a cloth to prevent droplets falling onto the custard.",
+        "zh": "蒸鍋水先煮滾，放入茶碗後轉細火蒸約18–25分鐘，視乎碗深。蒸蓋留少少縫或包布，避免水滴落蛋面。"
+      },
+      {
+        "title": {
+          "en": "Check and serve",
+          "zh": "檢查及上桌"
+        },
+        "en": "The custard should be set with a slight wobble in the centre and no liquid egg running from a skewer. Garnish lightly with spring onion if desired.",
+        "zh": "中央應凝固但仍輕輕晃動，竹籤插入不應流出大量蛋液。可少量撒蔥裝飾。"
+      }
+    ],
+    "notes": {
+      "en": "For this Morita tsuyu, follow the bottle's chawanmushi dilution guidance (1 part tsuyu to 8 parts water). The 40 g tsuyu + 367 g water ratio is scaled from the user's previous 3-egg version. Steam gently—high heat makes the custard coarse or porous.",
+      "zh": "此盛田 Tsuyu 瓶身茶碗蒸指示為1份 Tsuyu 配8份水；40g Tsuyu＋367g水為按之前3蛋比例增加至4蛋。必須細火蒸，大火會令蛋粗糙及出蜂窩。"
+    }
   }
 ]
