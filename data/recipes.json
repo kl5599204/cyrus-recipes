@@ -17075,5 +17075,258 @@
       "en": "For this Morita tsuyu, follow the bottle's chawanmushi dilution guidance (1 part tsuyu to 8 parts water). The 40 g tsuyu + 367 g water ratio is scaled from the user's previous 3-egg version. Steam gently—high heat makes the custard coarse or porous.",
       "zh": "此盛田 Tsuyu 瓶身茶碗蒸指示為1份 Tsuyu 配8份水；40g Tsuyu＋367g水為按之前3蛋比例增加至4蛋。必須細火蒸，大火會令蛋粗糙及出蜂窩。"
     }
+  },
+  {
+    "id": "creamy-chicken-messicani-satay-pork",
+    "title": {
+      "en": "Creamy chicken soup Messicani with satay pork",
+      "zh": "忌廉雞湯 Messicani 通粉配沙爹豬肉"
+    },
+    "cuisine": {
+      "en": "Hong Kong fusion",
+      "zh": "港式 Fusion"
+    },
+    "type": {
+      "en": "Main",
+      "zh": "主菜"
+    },
+    "baseServings": 3,
+    "minutes": 35,
+    "added": "2026-11-30",
+    "tags": [
+      "pasta",
+      "satay",
+      "pork",
+      "creamy",
+      "fusion",
+      "quick"
+    ],
+    "image": "assets/photos/noodles.jpg",
+    "ingredients": [
+      {
+        "name": {
+          "en": "Messicani pasta",
+          "zh": "Messicani 通粉"
+        },
+        "amount": "160–180 g"
+      },
+      {
+        "name": {
+          "en": "Campbell’s Cream of Chicken soup",
+          "zh": "Campbell’s 忌廉雞湯"
+        },
+        "amount": "1 can (295 g)"
+      },
+      {
+        "name": {
+          "en": "Water",
+          "zh": "水"
+        },
+        "amount": "500 ml"
+      },
+      {
+        "name": {
+          "en": "Milk",
+          "zh": "牛奶"
+        },
+        "amount": "200 ml"
+      },
+      {
+        "name": {
+          "en": "Ham slices",
+          "zh": "火腿片"
+        },
+        "amount": "2–3 slices"
+      },
+      {
+        "name": {
+          "en": "Butter",
+          "zh": "牛油"
+        },
+        "amount": "5–10 g"
+      },
+      {
+        "name": {
+          "en": "White pepper",
+          "zh": "白胡椒"
+        },
+        "amount": "to taste"
+      },
+      {
+        "name": {
+          "en": "Chicken powder (optional)",
+          "zh": "雞粉（可選）"
+        },
+        "amount": "0–3 g"
+      },
+      {
+        "name": {
+          "en": "Pork loin",
+          "zh": "豬柳／豬肉"
+        },
+        "amount": "300 g"
+      },
+      {
+        "name": {
+          "en": "Onion",
+          "zh": "洋蔥"
+        },
+        "amount": "½, thinly sliced"
+      },
+      {
+        "name": {
+          "en": "Garlic",
+          "zh": "蒜頭"
+        },
+        "amount": "2 cloves, minced"
+      },
+      {
+        "name": {
+          "en": "Satay sauce",
+          "zh": "沙爹醬"
+        },
+        "amount": "1½ tbsp"
+      },
+      {
+        "name": {
+          "en": "Sa cha sauce",
+          "zh": "沙茶醬"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Peanut butter",
+          "zh": "花生醬"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Soy sauce",
+          "zh": "生抽"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Oyster sauce",
+          "zh": "蠔油"
+        },
+        "amount": "1 tsp"
+      },
+      {
+        "name": {
+          "en": "Sugar",
+          "zh": "糖"
+        },
+        "amount": "1 tsp"
+      },
+      {
+        "name": {
+          "en": "Water",
+          "zh": "水（沙爹汁）"
+        },
+        "amount": "4–5 tbsp"
+      },
+      {
+        "name": {
+          "en": "Cornstarch",
+          "zh": "生粉"
+        },
+        "amount": "1 tsp (for sauce)"
+      },
+      {
+        "name": {
+          "en": "Soy sauce",
+          "zh": "生抽（醃肉）"
+        },
+        "amount": "1 tsp"
+      },
+      {
+        "name": {
+          "en": "Sugar",
+          "zh": "糖（醃肉）"
+        },
+        "amount": "½ tsp"
+      },
+      {
+        "name": {
+          "en": "White pepper",
+          "zh": "白胡椒（醃肉）"
+        },
+        "amount": "a pinch"
+      },
+      {
+        "name": {
+          "en": "Cornstarch",
+          "zh": "生粉（醃肉）"
+        },
+        "amount": "1 tsp"
+      },
+      {
+        "name": {
+          "en": "Oil",
+          "zh": "油（醃肉）"
+        },
+        "amount": "1 tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "en": "Marinate the pork",
+          "zh": "醃豬肉"
+        },
+        "en": "Thinly slice the pork. Mix with 1 tsp soy sauce, ½ tsp sugar, a pinch of white pepper, 1 tsp cornstarch and 1 tsp oil. Marinate for 15–20 minutes.",
+        "zh": "豬肉切薄片，加入 1 細匙生抽、½ 細匙糖、少許白胡椒、1 細匙生粉及 1 細匙油拌勻，醃 15–20 分鐘。"
+      },
+      {
+        "title": {
+          "en": "Prepare the satay sauce",
+          "zh": "調沙爹醬汁"
+        },
+        "en": "Mix satay sauce, sa cha sauce, peanut butter, soy sauce, oyster sauce, sugar, 4–5 tbsp water and 1 tsp cornstarch until smooth.",
+        "zh": "將沙爹醬、沙茶醬、花生醬、生抽、蠔油、糖、4–5 大匙水及 1 細匙生粉拌勻至滑。"
+      },
+      {
+        "title": {
+          "en": "Cook the pasta",
+          "zh": "煮通粉"
+        },
+        "en": "Cook Messicani in salted boiling water until just al dente. Drain and reserve a little pasta water.",
+        "zh": "Messicani 放入鹽水煮至 al dente，瀝水，留少量通粉水備用。"
+      },
+      {
+        "title": {
+          "en": "Make the creamy chicken soup",
+          "zh": "煮忌廉雞湯"
+        },
+        "en": "Sauté sliced ham in butter. Add the cream of chicken soup and 500 ml water, stirring until smooth and simmering. Add milk and simmer gently for 3–5 minutes. Season with white pepper and optional chicken powder.",
+        "zh": "牛油炒香切片火腿，加入忌廉雞湯及 500 ml 水攪勻煮滾。加入牛奶，小火煮 3–5 分鐘，最後用白胡椒及可選雞粉調味。"
+      },
+      {
+        "title": {
+          "en": "Cook the satay pork",
+          "zh": "炒沙爹豬肉"
+        },
+        "en": "Heat a little oil in a pan and sear the pork in batches until about 80% cooked; remove. Sauté onion and garlic until fragrant. Add the satay sauce and stir-fry briefly. Return pork and toss until cooked through and the sauce thickens and coats the meat.",
+        "zh": "鍋中加少許油，豬肉分批炒至約八成熟盛起。炒香洋蔥及蒜蓉，加入沙爹醬汁炒香；豬肉回鍋炒至熟透，醬汁收濃掛肉。"
+      },
+      {
+        "title": {
+          "en": "Combine and serve",
+          "zh": "組合上碟"
+        },
+        "en": "Add the pasta to the creamy chicken soup and simmer for 1–2 minutes, adding a splash of reserved pasta water if needed. Ladle into bowls and top generously with satay pork.",
+        "zh": "通粉加入忌廉雞湯煮 1–2 分鐘，如太濃可加少量通粉水。盛碗後鋪上沙爹豬肉 topping 即成。"
+      }
+    ],
+    "notes": [
+      {
+        "en": "Keep the soup relatively light; the satay pork is rich and savoury, so the pasta soup should not be overly creamy or salty.",
+        "zh": "湯底保持較清爽；沙爹豬肉 topping 味道濃郁，所以忌廉雞湯唔好煮得太濃或太鹹。"
+      }
+    ]
   }
 ]
