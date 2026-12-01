@@ -17328,5 +17328,416 @@
         "zh": "湯底保持較清爽；沙爹豬肉 topping 味道濃郁，所以忌廉雞湯唔好煮得太濃或太鹹。"
       }
     ]
+  },
+  {
+    "id": "ginger-scallion-black-bean-chicken-wings-pot",
+    "title": {
+      "en": "Ginger, scallion & black bean chicken wing pot",
+      "zh": "薑蔥豆豉雞翼煲"
+    },
+    "cuisine": {
+      "en": "Hong Kong",
+      "zh": "港式"
+    },
+    "type": {
+      "en": "Main",
+      "zh": "主菜"
+    },
+    "baseServings": 3,
+    "minutes": 45,
+    "added": "2026-12-01",
+    "tags": [
+      "chicken",
+      "wings",
+      "black-bean",
+      "ginger",
+      "scallion",
+      "one-pot"
+    ],
+    "image": "assets/photos/noodles.jpg",
+    "ingredients": [
+      {
+        "name": {
+          "en": "Chicken wings",
+          "zh": "雞翼"
+        },
+        "amount": "700–800 g"
+      },
+      {
+        "name": {
+          "en": "Ginger",
+          "zh": "薑"
+        },
+        "amount": "40 g"
+      },
+      {
+        "name": {
+          "en": "Scallions",
+          "zh": "蔥"
+        },
+        "amount": "4–5"
+      },
+      {
+        "name": {
+          "en": "Garlic",
+          "zh": "蒜頭"
+        },
+        "amount": "4 cloves"
+      },
+      {
+        "name": {
+          "en": "Fermented black beans",
+          "zh": "豆豉"
+        },
+        "amount": "1½ tbsp"
+      },
+      {
+        "name": {
+          "en": "Onion (optional)",
+          "zh": "洋蔥（可選）"
+        },
+        "amount": "½"
+      },
+      {
+        "name": {
+          "en": "Shaoxing wine",
+          "zh": "紹興酒"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Oil",
+          "zh": "油"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Light soy sauce",
+          "zh": "生抽"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Dark soy sauce",
+          "zh": "老抽"
+        },
+        "amount": "1 tsp"
+      },
+      {
+        "name": {
+          "en": "Oyster sauce",
+          "zh": "蠔油"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Sugar",
+          "zh": "糖"
+        },
+        "amount": "1 tsp"
+      },
+      {
+        "name": {
+          "en": "White pepper",
+          "zh": "白胡椒"
+        },
+        "amount": "a little"
+      },
+      {
+        "name": {
+          "en": "Sesame oil",
+          "zh": "麻油"
+        },
+        "amount": "1 tsp"
+      },
+      {
+        "name": {
+          "en": "Cornstarch",
+          "zh": "生粉"
+        },
+        "amount": "1 tsp"
+      },
+      {
+        "name": {
+          "en": "Water",
+          "zh": "水"
+        },
+        "amount": "100 ml"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "en": "Marinate the wings",
+          "zh": "醃雞翼"
+        },
+        "en": "Pat the wings dry and mix with light soy, dark soy, oyster sauce, sugar, white pepper, sesame oil and cornstarch. Marinate for 30 minutes.",
+        "zh": "雞翼抹乾，加入生抽、老抽、蠔油、糖、白胡椒、麻油及生粉拌勻，醃30分鐘。"
+      },
+      {
+        "title": {
+          "en": "Prepare aromatics",
+          "zh": "備料"
+        },
+        "en": "Slice ginger; separate scallion whites and greens. Roughly chop garlic and rinse the fermented black beans. Slice onion if using.",
+        "zh": "薑切片／絲；蔥分蔥白及蔥綠；蒜頭略切，豆豉洗淨；如用洋蔥切絲。"
+      },
+      {
+        "title": {
+          "en": "Brown the wings",
+          "zh": "煎香雞翼"
+        },
+        "en": "Heat oil in a pot or deep pan. Brown the wings on both sides in batches; remove and set aside.",
+        "zh": "煲或深鍋加油，雞翼分批煎至兩面金黃，先盛起。"
+      },
+      {
+        "title": {
+          "en": "Fry the aromatics",
+          "zh": "爆香薑蔥豆豉"
+        },
+        "en": "In the same pot, fry ginger, garlic, black beans and scallion whites until fragrant. Add onion if using, then splash in Shaoxing wine.",
+        "zh": "用原鍋爆香薑、蒜、豆豉及蔥白；如用洋蔥加入炒香，最後灒紹興酒。"
+      },
+      {
+        "title": {
+          "en": "Braise",
+          "zh": "燜煮"
+        },
+        "en": "Return the wings to the pot and add 100 ml water. Cover and simmer over medium-low heat for 12–15 minutes, turning the wings halfway, until cooked through.",
+        "zh": "雞翼回鍋，加入100 ml水，蓋上以中小火燜12–15分鐘，中途翻動一次，確保熟透。"
+      },
+      {
+        "title": {
+          "en": "Reduce and finish",
+          "zh": "收汁"
+        },
+        "en": "Uncover and reduce the sauce until glossy and coating the wings. Finish with scallion greens and extra ginger strips.",
+        "zh": "開蓋收汁至濃稠掛雞翼，最後加入蔥綠及薑絲即可。"
+      }
+    ],
+    "notes": {
+      "en": "The optional onion adds sweetness. Adjust the braising liquid slightly if the pot is wide and evaporates quickly.",
+      "zh": "洋蔥可增加甜味；如用較闊鍋具、蒸發較快，可按情況少量補水。"
+    }
+  },
+  {
+    "id": "mixed-vegetable-dried-shrimp-glass-noodle-pot",
+    "title": {
+      "en": "Mixed vegetable & dried shrimp glass-noodle pot",
+      "zh": "雜菜蝦米粉絲煲"
+    },
+    "cuisine": {
+      "en": "Hong Kong home-style",
+      "zh": "港式家常"
+    },
+    "type": {
+      "en": "Main / light meal",
+      "zh": "主菜／輕食"
+    },
+    "baseServings": 3,
+    "minutes": 30,
+    "added": "2026-12-01",
+    "tags": [
+      "vegetables",
+      "glass-noodles",
+      "dried-shrimp",
+      "one-pot",
+      "light"
+    ],
+    "image": "assets/photos/noodles.jpg",
+    "ingredients": [
+      {
+        "name": {
+          "en": "Spinach",
+          "zh": "菠菜"
+        },
+        "amount": "150 g"
+      },
+      {
+        "name": {
+          "en": "Broccoli",
+          "zh": "西蘭花"
+        },
+        "amount": "200 g"
+      },
+      {
+        "name": {
+          "en": "Carrot",
+          "zh": "紅蘿蔔"
+        },
+        "amount": "100 g"
+      },
+      {
+        "name": {
+          "en": "Cabbage",
+          "zh": "椰菜"
+        },
+        "amount": "200 g"
+      },
+      {
+        "name": {
+          "en": "Glass noodles",
+          "zh": "粉絲"
+        },
+        "amount": "2 bundles (about 100 g)"
+      },
+      {
+        "name": {
+          "en": "Dried shrimp",
+          "zh": "蝦米"
+        },
+        "amount": "20–25 g"
+      },
+      {
+        "name": {
+          "en": "Ginger",
+          "zh": "薑"
+        },
+        "amount": "3 slices"
+      },
+      {
+        "name": {
+          "en": "Garlic",
+          "zh": "蒜頭"
+        },
+        "amount": "3 cloves"
+      },
+      {
+        "name": {
+          "en": "Scallions",
+          "zh": "蔥"
+        },
+        "amount": "2"
+      },
+      {
+        "name": {
+          "en": "Chicken stock or water",
+          "zh": "雞湯／水"
+        },
+        "amount": "350 ml"
+      },
+      {
+        "name": {
+          "en": "Reserved dried-shrimp soaking water",
+          "zh": "蝦米浸水"
+        },
+        "amount": "about 100 ml, strained"
+      },
+      {
+        "name": {
+          "en": "Oil",
+          "zh": "油"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Oyster sauce",
+          "zh": "蠔油"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Light soy sauce",
+          "zh": "生抽"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Fish sauce (optional)",
+          "zh": "魚露（可選）"
+        },
+        "amount": "½ tsp"
+      },
+      {
+        "name": {
+          "en": "Sugar",
+          "zh": "糖"
+        },
+        "amount": "½ tsp"
+      },
+      {
+        "name": {
+          "en": "White pepper",
+          "zh": "白胡椒"
+        },
+        "amount": "a little"
+      },
+      {
+        "name": {
+          "en": "Sesame oil",
+          "zh": "麻油"
+        },
+        "amount": "1 tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "en": "Soak noodles and shrimp",
+          "zh": "浸粉絲及蝦米"
+        },
+        "en": "Soak glass noodles in warm water for 10–15 minutes, then cut shorter and drain. Rinse dried shrimp and soak for 10 minutes; strain and reserve the soaking water.",
+        "zh": "粉絲用暖水浸10–15分鐘，剪短瀝乾。蝦米洗淨浸10分鐘，隔渣留浸蝦米水。"
+      },
+      {
+        "title": {
+          "en": "Prepare vegetables",
+          "zh": "備菜"
+        },
+        "en": "Cut broccoli into florets, carrot into thin slices, cabbage into bite-size pieces, and scallions into sections. Wash spinach and drain.",
+        "zh": "西蘭花切細朵、紅蘿蔔切薄片、椰菜切件、蔥切段；菠菜洗淨瀝乾。"
+      },
+      {
+        "title": {
+          "en": "Fry aromatics and shrimp",
+          "zh": "爆香薑蒜蝦米"
+        },
+        "en": "Heat oil in a pot. Fry ginger, garlic and dried shrimp for 1–2 minutes until fragrant.",
+        "zh": "煲內加油，爆香薑、蒜及蝦米1–2分鐘。"
+      },
+      {
+        "title": {
+          "en": "Cook the firmer vegetables",
+          "zh": "炒硬身蔬菜"
+        },
+        "en": "Add carrot, broccoli and cabbage; stir-fry for about 2 minutes.",
+        "zh": "加入紅蘿蔔、西蘭花及椰菜炒約2分鐘。"
+      },
+      {
+        "title": {
+          "en": "Simmer",
+          "zh": "煮蔬菜"
+        },
+        "en": "Add chicken stock or water, about 100 ml reserved shrimp soaking water, oyster sauce, soy sauce, optional fish sauce, sugar and white pepper. Cover and simmer for 4–5 minutes.",
+        "zh": "加入雞湯／水、約100 ml蝦米水、蠔油、生抽、可選魚露、糖及白胡椒，蓋煮4–5分鐘。"
+      },
+      {
+        "title": {
+          "en": "Add noodles and spinach",
+          "zh": "加入粉絲菠菜"
+        },
+        "en": "Add glass noodles and simmer for 3–4 minutes until they absorb the broth. Add spinach and cook for another 1–2 minutes until wilted.",
+        "zh": "加入粉絲煮3–4分鐘至吸汁；最後加入菠菜再煮1–2分鐘至軟身。"
+      },
+      {
+        "title": {
+          "en": "Finish and serve",
+          "zh": "完成"
+        },
+        "en": "Turn off the heat, stir in sesame oil and scallions, then serve hot.",
+        "zh": "熄火，加入麻油及蔥段拌勻，趁熱享用。"
+      }
+    ],
+    "notes": {
+      "en": "Use the reserved shrimp soaking liquid for extra savoury depth, but strain it carefully. Add the spinach at the end to keep it bright and tender.",
+      "zh": "蝦米水可增加鮮味，但記得隔清雜質；菠菜最後加入，保持翠綠及嫩口。"
+    }
   }
 ]
