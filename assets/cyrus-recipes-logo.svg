@@ -1,37 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-<rect width="512" height="512" rx="112" fill="#F7F1E7"/>
-<g fill="#3A281D">
-<!-- hair -->
-<path d="M123 207c-15-40 10-81 43-100 17-35 57-56 97-49 22-18 60-11 78 11 34 4 62 31 64 64 19 20 18 53 3 75-14 17-33 27-49 30l-4-47c-14-5-26-17-34-34-24 25-63 42-101 42-26 0-49-6-67-18-10 17-19 33-30 46z"/>
-<!-- face -->
-<path d="M153 186c13-22 36-33 60-33 29 0 52-12 70-31 10 23 25 36 46 44 6 35 7 67-4 94-13 35-47 54-85 52-35-2-62-21-78-49-15-26-18-51-9-77z" fill="#F7F1E7"/>
-<!-- ear and facial details -->
-<path d="M151 232c-18-9-28 5-24 24 5 18 20 25 31 18" fill="none" stroke="#3A281D" stroke-width="12" stroke-linecap="round"/>
-<path d="M269 213c10-9 23-8 28 3" fill="none" stroke="#3A281D" stroke-width="11" stroke-linecap="round"/>
-<path d="M305 232c4 15 18 20 28 24-12 8-21 9-29 5" fill="none" stroke="#3A281D" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M264 279c17 10 33 9 46 0" fill="none" stroke="#3A281D" stroke-width="11" stroke-linecap="round"/>
-<!-- neck -->
-<path d="M214 319l-2 28 58 4 4-36" fill="#F7F1E7" stroke="#3A281D" stroke-width="12" stroke-linejoin="round"/>
-<!-- torso / apron -->
-<path d="M126 361c18-25 45-39 82-43l34 31 31-31c43 8 76 28 93 57l-9 105H135z" fill="#3A281D"/>
-<path d="M203 347l38 43 39-43 23 15-18 95h-87l-17-95z" fill="#F7F1E7"/>
-<path d="M198 355l-28-16 16-27 34 35M283 355l30-16-16-27-36 35" fill="none" stroke="#3A281D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-<!-- left arm resting and hand -->
-<path d="M133 370c-25 13-37 39-29 65l42 55c17 19 45 12 52-9l-22-26-25-43 22-28" fill="#F7F1E7" stroke="#3A281D" stroke-width="12" stroke-linejoin="round"/>
-<path d="M168 465c-11-18-23-26-37-29" fill="none" stroke="#3A281D" stroke-width="10" stroke-linecap="round"/>
-<!-- right arm holding spoon -->
-<path d="M331 362c21-5 36 8 42 27l9 39-27 21-27-46" fill="#F7F1E7" stroke="#3A281D" stroke-width="12" stroke-linejoin="round"/>
-<path d="M350 438l-23-28-16 12 20 33 23-17" fill="#F7F1E7" stroke="#3A281D" stroke-width="12" stroke-linejoin="round"/>
-<!-- spoon -->
-<path d="M324 389l-58-79" stroke="#3A281D" stroke-width="13" stroke-linecap="round"/>
-<ellipse cx="250" cy="274" rx="22" ry="31" transform="rotate(-34 250 274)" fill="#3A281D"/>
-<!-- pot and steam -->
-<path d="M387 240c-2-27 19-41 17-62 26 18 27 39 9 62" fill="none" stroke="#3A281D" stroke-width="13" stroke-linecap="round"/>
-<path d="M370 258c-10-24 10-38 8-57 23 13 27 31 14 57" fill="none" stroke="#3A281D" stroke-width="13" stroke-linecap="round"/>
-<rect x="341" y="346" width="118" height="14" rx="7"/>
-<path d="M352 361h96l-8 71c-2 16-13 25-29 25h-24c-17 0-27-9-29-25z" fill="#F7F1E7" stroke="#3A281D" stroke-width="12" stroke-linejoin="round"/>
-<path d="M338 374h-20v28h20M462 374h20v28h-20" fill="none" stroke="#3A281D" stroke-width="12" stroke-linecap="round"/>
-<path d="M386 337v-13h24v13" stroke="#3A281D" stroke-width="12" stroke-linecap="round"/>
+<rect width="512" height="512" fill="#000"/>
+<circle cx="256" cy="256" r="250" fill="#fff5e4"/>
+<g stroke="#3a281d" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<!-- hair silhouette -->
+<path d="M115 185 Q96 142 135 103 Q157 61 211 65 Q255 31 300 64 Q353 51 383 93 Q420 123 397 177 Q386 201 362 216"/>
+<path d="M118 181 Q91 208 105 251 Q115 287 151 302"/>
+<path d="M126 181 Q155 149 193 143 Q249 142 287 113 Q312 142 341 151 Q364 183 360 223"/>
+<!-- face outline -->
+<path d="M149 182 Q139 218 151 263 Q163 307 202 327 Q240 349 284 332 Q322 316 333 277 Q342 245 333 199"/>
+<!-- hair fringe -->
+<path d="M120 171 Q151 188 188 169 Q222 151 246 123 Q265 156 293 163 Q315 170 331 151"/>
+<!-- facial features -->
+<path d="M205 224 Q223 241 243 224 M287 225 Q304 239 318 222"/>
+<path d="M258 245 Q272 273 259 284"/>
+<path d="M239 301 Q264 314 286 300"/>
+<path d="M170 251 Q150 241 147 264 Q151 286 174 282"/>
+<!-- neck and apron -->
+<path d="M217 327 L215 355 M286 326 L289 355"/>
+<path d="M160 361 Q192 338 220 348 L255 378 L292 347 Q342 348 370 377 L386 447 L145 447 Z"/>
+<path d="M220 354 L255 386 L290 354 L316 373 L303 434 L206 434 L194 373 Z"/>
+<path d="M182 374 Q148 383 129 419 Q116 449 139 475 Q161 495 188 478 L220 448"/>
+<path d="M154 469 Q180 462 207 487"/>
+<path d="M342 368 Q372 353 392 382 L405 422 Q398 446 376 444 L351 407"/>
+<!-- hand and spoon -->
+<path d="M370 411 Q385 390 401 401 Q420 418 411 438 Q400 451 381 439"/>
+<path d="M384 408 L314 333"/>
+<ellipse cx="301" cy="320" rx="18" ry="25" fill="#3a281d"/>
+<!-- steam -->
+<path d="M393 288 Q370 257 390 228 Q409 204 398 182"/>
+<path d="M426 294 Q405 270 423 245 Q439 224 429 205"/>
+<!-- pot -->
+<path d="M331 383 L451 383 M342 395 L352 453 Q357 473 379 473 L419 473 Q441 473 446 453 L455 395"/>
+<path d="M321 401 L339 401 M451 401 L469 401"/>
+<ellipse cx="397" cy="393" rx="58" ry="12"/>
 <!-- grounding line -->
-<path d="M86 476h340" stroke="#3A281D" stroke-width="13" stroke-linecap="round"/>
-</g></svg>
+<path d="M75 473 H438"/>
+</g>
+<!-- fill areas -->
+<path d="M151 187 Q135 236 156 270 Q182 320 222 334 Q258 347 292 330 Q328 309 338 268 Q344 230 332 192 L300 167 Q264 189 213 181 Q180 176 151 187Z" fill="#fff5e4"/>
+<path d="M160 366 Q192 343 221 354 L255 381 L290 354 Q342 353 366 379 L385 446 L146 446Z" fill="#3a281d"/>
+<path d="M215 355 L255 388 L291 355 L313 372 L301 432 L207 432 L195 372Z" fill="#fff5e4"/>
+<path d="M140 422 Q119 446 141 474 Q165 493 189 476 L216 449 Q189 421 140 422Z" fill="#fff5e4" stroke="#3a281d" stroke-width="16" stroke-linejoin="round"/>
+<path d="M342 397 L355 454 Q360 472 380 472 L419 472 Q440 472 445 454 L454 397Z" fill="#fff5e4" stroke="#3a281d" stroke-width="16" stroke-linejoin="round"/>
+</svg>
