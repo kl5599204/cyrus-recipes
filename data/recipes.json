@@ -17739,5 +17739,192 @@
       "en": "Use the reserved shrimp soaking liquid for extra savoury depth, but strain it carefully. Add the spinach at the end to keep it bright and tender.",
       "zh": "蝦米水可增加鮮味，但記得隔清雜質；菠菜最後加入，保持翠綠及嫩口。"
     }
+  },
+  {
+    "id": "creamy-tomato-shrimp-guanciale-penne",
+    "title": {
+      "en": "Creamy tomato shrimp & guanciale penne",
+      "zh": "忌廉番茄蝦仁煙頰肉長通粉"
+    },
+    "cuisine": {
+      "en": "Italian-inspired",
+      "zh": "意式風味"
+    },
+    "type": {
+      "en": "Pasta",
+      "zh": "意粉"
+    },
+    "baseServings": 2,
+    "minutes": 30,
+    "added": "2026-12-03",
+    "tags": [
+      "shrimp",
+      "guanciale",
+      "penne",
+      "tomato",
+      "cream cheese"
+    ],
+    "image": "assets/photos/seafood.jpg",
+    "ingredients": [
+      {
+        "name": {
+          "en": "Penne",
+          "zh": "Penne 長通粉"
+        },
+        "amount": "200 g"
+      },
+      {
+        "name": {
+          "en": "Raw peeled and deveined shrimp",
+          "zh": "生蝦仁（去殼去腸）"
+        },
+        "amount": "200 g"
+      },
+      {
+        "name": {
+          "en": "Guanciale, diced",
+          "zh": "煙頰肉（切粒）"
+        },
+        "amount": "60 g"
+      },
+      {
+        "name": {
+          "en": "Soft cream cheese",
+          "zh": "軟忌廉芝士"
+        },
+        "amount": "90 g"
+      },
+      {
+        "name": {
+          "en": "Onion, finely diced",
+          "zh": "洋蔥（切細粒）"
+        },
+        "amount": "¼"
+      },
+      {
+        "name": {
+          "en": "Garlic, minced",
+          "zh": "蒜蓉"
+        },
+        "amount": "3 cloves"
+      },
+      {
+        "name": {
+          "en": "Tomato paste",
+          "zh": "茄膏"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Chicken stock",
+          "zh": "雞湯"
+        },
+        "amount": "100 ml"
+      },
+      {
+        "name": {
+          "en": "Reserved pasta water",
+          "zh": "預留意粉水"
+        },
+        "amount": "100–150 ml"
+      },
+      {
+        "name": {
+          "en": "Butter",
+          "zh": "牛油"
+        },
+        "amount": "10 g"
+      },
+      {
+        "name": {
+          "en": "Italian herbs",
+          "zh": "意大利香草"
+        },
+        "amount": "½ tsp"
+      },
+      {
+        "name": {
+          "en": "Paprika",
+          "zh": "紅椒粉"
+        },
+        "amount": "¼ tsp"
+      },
+      {
+        "name": {
+          "en": "Black pepper",
+          "zh": "黑椒"
+        },
+        "amount": "to taste"
+      },
+      {
+        "name": {
+          "en": "Salt",
+          "zh": "鹽"
+        },
+        "amount": "to taste"
+      },
+      {
+        "name": {
+          "en": "Spinach, optional",
+          "zh": "菠菜（可選）"
+        },
+        "amount": "50–80 g"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "en": "Cook the penne",
+          "zh": "煮長通粉"
+        },
+        "en": "Cook penne in salted boiling water until al dente. Reserve 100–150 ml pasta water, then drain.",
+        "zh": "長通粉以鹽水煮至彈牙，瀝乾前預留100–150毫升意粉水。"
+      },
+      {
+        "title": {
+          "en": "Render the guanciale",
+          "zh": "煎香煙頰肉"
+        },
+        "en": "Place guanciale in a cold pan and cook over medium-low heat until the fat renders and the pieces turn golden and crisp. Remove and keep the rendered fat in the pan.",
+        "zh": "煙頰肉放入凍鑊，以中小火慢慢煎出油脂，煎至金黃香脆後盛起，保留鑊內油脂。"
+      },
+      {
+        "title": {
+          "en": "Sear the shrimp",
+          "zh": "煎蝦仁"
+        },
+        "en": "Season shrimp lightly with salt, pepper and paprika. Sear in the guanciale fat for about 1 minute per side until just opaque. Remove and set aside.",
+        "zh": "蝦仁以少許鹽、黑椒及紅椒粉調味，用煙頰肉油每面煎約1分鐘至剛轉不透明，盛起備用。"
+      },
+      {
+        "title": {
+          "en": "Build the tomato base",
+          "zh": "炒香番茄底"
+        },
+        "en": "Add onion to the pan and soften. Add garlic and tomato paste; cook for 1–2 minutes until fragrant and the paste darkens slightly.",
+        "zh": "用原鑊炒軟洋蔥，加入蒜蓉及茄膏炒1–2分鐘，至香氣釋出、茄膏顏色稍為加深。"
+      },
+      {
+        "title": {
+          "en": "Make the creamy sauce",
+          "zh": "煮忌廉醬汁"
+        },
+        "en": "Pour in chicken stock and add Italian herbs. Simmer for 2 minutes. Lower the heat and stir in cream cheese and butter until smooth; loosen with a little pasta water.",
+        "zh": "加入雞湯及意大利香草，小火煮約2分鐘。轉細火拌入忌廉芝士及牛油至順滑，再逐少加入意粉水調整濃稠度。"
+      },
+      {
+        "title": {
+          "en": "Toss and finish",
+          "zh": "拌麵及完成"
+        },
+        "en": "Add penne and toss until coated. Return shrimp for 30–60 seconds to warm through; add spinach if using and let it wilt. Finish with crisp guanciale and black pepper. Add more pasta water if needed.",
+        "zh": "加入長通粉拌勻掛汁，放回蝦仁翻熱30–60秒；如使用菠菜，加入至軟身。最後撒上香脆煙頰肉及黑椒，太稠可再加少量意粉水。"
+      }
+    ],
+    "notes": {
+      "en": "Keep the heat low when adding the cream cheese to prevent the sauce from splitting. The pasta water helps create a glossy, clingy sauce.",
+      "zh": "加入忌廉芝士時要保持細火，避免醬汁油水分離。意粉水有助乳化，令醬汁更順滑並能掛在通粉上。"
+    }
   }
 ]
