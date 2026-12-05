@@ -17926,5 +17926,226 @@
       "en": "Keep the heat low when adding the cream cheese to prevent the sauce from splitting. The pasta water helps create a glossy, clingy sauce.",
       "zh": "加入忌廉芝士時要保持細火，避免醬汁油水分離。意粉水有助乳化，令醬汁更順滑並能掛在通粉上。"
     }
+  },
+  {
+    "id": "dakhanmari-instant-pot",
+    "title": {
+      "en": "Instant Pot Dakhanmari (Korean Whole Chicken Hotpot)",
+      "zh": "Instant Pot 韓式 닭한마리（一隻雞湯鍋）"
+    },
+    "cuisine": {
+      "en": "Korean",
+      "zh": "韓國"
+    },
+    "type": {
+      "en": "Main",
+      "zh": "主菜"
+    },
+    "baseServings": 3,
+    "minutes": 75,
+    "added": "2026-12-05",
+    "tags": [
+      "Korean",
+      "chicken",
+      "hotpot",
+      "Instant Pot",
+      "dakhanmari"
+    ],
+    "ingredients": [
+      {
+        "name": {
+          "en": "Whole chicken",
+          "zh": "全雞"
+        },
+        "amount": "1.053 kg"
+      },
+      {
+        "name": {
+          "en": "Water",
+          "zh": "清水"
+        },
+        "amount": "1.5 L"
+      },
+      {
+        "name": {
+          "en": "Vegetable stock seasoning pack (야채다시팩)",
+          "zh": "韓式蔬菜高湯包（야채다시팩）"
+        },
+        "amount": "1 pack"
+      },
+      {
+        "name": {
+          "en": "Dried kelp (dashima / kombu)",
+          "zh": "昆布"
+        },
+        "amount": "1 piece"
+      },
+      {
+        "name": {
+          "en": "Garlic cloves",
+          "zh": "蒜頭"
+        },
+        "amount": "8 cloves"
+      },
+      {
+        "name": {
+          "en": "Fresh ginger",
+          "zh": "薑"
+        },
+        "amount": "15 g"
+      },
+      {
+        "name": {
+          "en": "Onion",
+          "zh": "洋蔥"
+        },
+        "amount": "½"
+      },
+      {
+        "name": {
+          "en": "Spring onions",
+          "zh": "蔥"
+        },
+        "amount": "2"
+      },
+      {
+        "name": {
+          "en": "Whole black peppercorns",
+          "zh": "黑胡椒粒"
+        },
+        "amount": "½ tsp"
+      },
+      {
+        "name": {
+          "en": "Potatoes",
+          "zh": "薯仔"
+        },
+        "amount": "as desired"
+      },
+      {
+        "name": {
+          "en": "Salt",
+          "zh": "鹽"
+        },
+        "amount": "to taste"
+      },
+      {
+        "name": {
+          "en": "Soy sauce",
+          "zh": "豉油"
+        },
+        "amount": "3 tbsp"
+      },
+      {
+        "name": {
+          "en": "White vinegar",
+          "zh": "白醋"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Mirin",
+          "zh": "味醂"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Gochugaru",
+          "zh": "韓國辣椒粉"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Sugar",
+          "zh": "糖"
+        },
+        "amount": "½ tsp"
+      },
+      {
+        "name": {
+          "en": "Minced garlic",
+          "zh": "蒜蓉"
+        },
+        "amount": "1 tsp"
+      },
+      {
+        "name": {
+          "en": "Chicken broth",
+          "zh": "雞湯"
+        },
+        "amount": "2 tbsp"
+      },
+      {
+        "name": {
+          "en": "Finely chopped spring onion",
+          "zh": "蔥花"
+        },
+        "amount": "2 tbsp"
+      },
+      {
+        "name": {
+          "en": "Sesame oil",
+          "zh": "麻油"
+        },
+        "amount": "½ tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "en": "Prepare the broth",
+          "zh": "準備湯底"
+        },
+        "en": "Place the whole chicken in the Instant Pot with 1.5 L water, garlic, ginger, half an onion, 2 spring onions, whole black peppercorns and the vegetable stock seasoning pack. Do not cut the chicken into pieces first. Add the kombu for a short steep only; remove it before pressure cooking, as prolonged high-pressure cooking can make the broth overly strong or bitter.",
+        "zh": "全雞不用預先斬件，放入 Instant Pot，加入 1.5L 水、蒜頭、薑、半個洋蔥、2條蔥、黑胡椒粒及一包韓式蔬菜高湯包。昆布只短時間浸出味道，壓力烹調前取走，避免長時間高壓令湯味過濃或帶苦味。"
+      },
+      {
+        "title": {
+          "en": "Pressure cook",
+          "zh": "高壓烹調"
+        },
+        "en": "Cook on High Pressure for 25 minutes, followed by 15 minutes natural release. Carefully release any remaining pressure. Check the thickest part of the chicken reaches 75°C; continue cooking if needed.",
+        "zh": "選 High Pressure 高壓煮 25 分鐘，自然排氣 15 分鐘，再小心釋放剩餘壓力。用食物溫度計檢查雞肉最厚位置達到 75°C；未達標便繼續煮至熟透。"
+      },
+      {
+        "title": {
+          "en": "Deepen and season the broth",
+          "zh": "加深湯底味道"
+        },
+        "en": "Remove the chicken and stock pack. For a deeper broth, use Sauté to simmer the broth uncovered for 10–15 minutes, then season with salt to taste.",
+        "zh": "取出雞隻及高湯包。如想湯底更濃郁，可用 Sauté 模式打開鍋蓋煮 10–15 分鐘，最後按口味加鹽。"
+      },
+      {
+        "title": {
+          "en": "Add vegetables and potatoes",
+          "zh": "加入蔬菜及薯仔"
+        },
+        "en": "Add potatoes to the broth and simmer until tender. Serve the chicken whole or cut it into serving pieces at the table. The broth can be ladled over the chicken and vegetables.",
+        "zh": "將薯仔加入湯底，煮至軟熟。雞肉可整隻上桌，或上桌前斬件；將熱湯淋在雞肉及蔬菜上享用。"
+      },
+      {
+        "title": {
+          "en": "Mix the dipping sauce",
+          "zh": "調製蘸醬"
+        },
+        "en": "Mix soy sauce, white vinegar, mirin, gochugaru, sugar, minced garlic, 2 tbsp chicken broth, chopped spring onion and sesame oil. Rest for 10–15 minutes before serving.",
+        "zh": "將豉油、白醋、味醂、韓國辣椒粉、糖、蒜蓉、2湯匙雞湯、蔥花及麻油拌勻，靜置 10–15 分鐘後蘸雞肉享用。"
+      },
+      {
+        "title": {
+          "en": "Serve",
+          "zh": "享用"
+        },
+        "en": "Serve the chicken hot with the broth, potatoes and dipping sauce. No Korean mustard is needed for this sauce.",
+        "zh": "雞肉趁熱配湯、薯仔及自製蘸醬享用；這個版本不需要韓國芥末。"
+      }
+    ],
+    "notes": {
+      "en": "A whole 1.053 kg chicken was used. The longer 25-minute pressure cook and natural release were chosen for a deeper broth. Kombu is not pressure-cooked. White vinegar and mirin are used in the dipping sauce; Korean mustard is omitted.",
+      "zh": "本食譜使用 1.053kg 全雞。為取得更濃郁湯底，採用高壓 25 分鐘及自然排氣；昆布不放入壓力烹調。蘸醬使用白醋及味醂，不加韓國芥末。"
+    }
   }
 ]
