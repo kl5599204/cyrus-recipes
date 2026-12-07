@@ -18147,5 +18147,206 @@
       "en": "A whole 1.053 kg chicken was used. The longer 25-minute pressure cook and natural release were chosen for a deeper broth. Kombu is not pressure-cooked. White vinegar and mirin are used in the dipping sauce; Korean mustard is omitted.",
       "zh": "本食譜使用 1.053kg 全雞。為取得更濃郁湯底，採用高壓 25 分鐘及自然排氣；昆布不放入壓力烹調。蘸醬使用白醋及味醂，不加韓國芥末。"
     }
+  },
+  {
+    "id": "red-wine-braised-beef-short-rib-rice",
+    "title": {
+      "en": "Red wine braised beef short rib ends with rice",
+      "zh": "紅酒燴牛肋骨邊配白飯"
+    },
+    "cuisine": {
+      "en": "French-inspired",
+      "zh": "法式風味"
+    },
+    "type": {
+      "en": "Main",
+      "zh": "主菜"
+    },
+    "baseServings": 2,
+    "minutes": 75,
+    "added": "2026-12-07",
+    "tags": [
+      "beef",
+      "short ribs",
+      "red wine",
+      "instant pot",
+      "rice"
+    ],
+    "ingredients": [
+      {
+        "name": {
+          "en": "Bone-in beef short rib ends",
+          "zh": "連骨牛肋骨邊"
+        },
+        "amount": "400–500 g"
+      },
+      {
+        "name": {
+          "en": "Red wine",
+          "zh": "紅酒"
+        },
+        "amount": "180 ml"
+      },
+      {
+        "name": {
+          "en": "Beef stock",
+          "zh": "牛肉高湯"
+        },
+        "amount": "120 ml"
+      },
+      {
+        "name": {
+          "en": "Onion, roughly chopped",
+          "zh": "洋蔥（切約2 cm件）"
+        },
+        "amount": "100 g"
+      },
+      {
+        "name": {
+          "en": "Carrot, roughly chopped",
+          "zh": "紅蘿蔔（切約2 cm件）"
+        },
+        "amount": "70 g"
+      },
+      {
+        "name": {
+          "en": "Celery, cut into pieces",
+          "zh": "西芹（切約1.5–2 cm段）"
+        },
+        "amount": "50 g"
+      },
+      {
+        "name": {
+          "en": "Garlic, crushed or chopped",
+          "zh": "蒜頭（拍扁或切碎）"
+        },
+        "amount": "3 cloves"
+      },
+      {
+        "name": {
+          "en": "Tomato paste",
+          "zh": "茄膏"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Worcestershire sauce",
+          "zh": "喼汁"
+        },
+        "amount": "2 tsp"
+      },
+      {
+        "name": {
+          "en": "Butter",
+          "zh": "牛油"
+        },
+        "amount": "15 g"
+      },
+      {
+        "name": {
+          "en": "Olive oil",
+          "zh": "橄欖油"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Bay leaf",
+          "zh": "月桂葉"
+        },
+        "amount": "1"
+      },
+      {
+        "name": {
+          "en": "Dried thyme",
+          "zh": "乾百里香"
+        },
+        "amount": "½ tsp"
+      },
+      {
+        "name": {
+          "en": "Sugar",
+          "zh": "糖"
+        },
+        "amount": "½ tsp"
+      },
+      {
+        "name": {
+          "en": "Salt and black pepper",
+          "zh": "鹽及黑椒"
+        },
+        "amount": "to taste"
+      },
+      {
+        "name": {
+          "en": "Uncooked rice",
+          "zh": "生米"
+        },
+        "amount": "150 g"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "en": "Prepare and season the beef",
+          "zh": "處理及調味牛肋骨"
+        },
+        "en": "Pat the bone-in short rib ends thoroughly dry. Season all over with salt and black pepper. Keep the bones attached; do not chop through them. Cut the onion, carrot and celery into chunky pieces.",
+        "zh": "連骨牛肋骨邊用廚房紙徹底印乾，表面均勻撒上鹽及黑椒。保留骨頭，不要用刀斬骨。洋蔥、紅蘿蔔及西芹切成較大的件。"
+      },
+      {
+        "title": {
+          "en": "Brown the beef",
+          "zh": "煎香牛肋骨"
+        },
+        "en": "Set the Instant Pot to Sauté. Heat the olive oil and brown the beef well on all sides in batches. Remove and set aside.",
+        "zh": "Instant Pot 選 Sauté，加入橄欖油，分批將牛肋骨各面煎至深啡色，取出備用。"
+      },
+      {
+        "title": {
+          "en": "Build the vegetable base",
+          "zh": "炒香蔬菜底"
+        },
+        "en": "Add the onion, carrot and celery. Sauté for 4–5 minutes until softened and lightly coloured. Add the garlic and tomato paste; cook for another minute.",
+        "zh": "原鍋加入洋蔥、紅蘿蔔及西芹，炒4–5分鐘至稍軟及微微上色。加入蒜頭及茄膏，再炒約1分鐘。"
+      },
+      {
+        "title": {
+          "en": "Deglaze with red wine",
+          "zh": "加入紅酒刮鍋底"
+        },
+        "en": "Pour in the red wine and simmer for 3–4 minutes. Scrape the bottom of the pot thoroughly to release all the browned bits and help prevent a burn warning.",
+        "zh": "倒入紅酒，煮3–4分鐘；用鍋鏟徹底刮起鍋底焦香部分，避免壓力煮時出現 Burn 警告。"
+      },
+      {
+        "title": {
+          "en": "Pressure-braise the short ribs",
+          "zh": "高壓燴煮牛肋骨"
+        },
+        "en": "Return the beef to the pot. Add the beef stock, Worcestershire sauce, bay leaf, thyme and sugar. Check that the total thin liquid meets your Instant Pot model's minimum requirement. Seal and cook on High Pressure for 40 minutes, followed by a 15-minute natural release; release any remaining pressure carefully.",
+        "zh": "牛肋骨放回鍋中，加入牛肉高湯、喼汁、月桂葉、百里香及糖。確認總液體量符合 Instant Pot 型號的最低要求。蓋好閥門，以 High Pressure 高壓煮40分鐘，完成後自然洩壓15分鐘，再小心排走剩餘壓力。"
+      },
+      {
+        "title": {
+          "en": "Reduce and finish the gravy",
+          "zh": "收汁及完成醬汁"
+        },
+        "en": "Carefully remove the beef and bay leaf. Set the pot to Sauté and simmer the sauce until reduced and glossy. Taste and adjust the seasoning. Stir in the butter, then return the beef and turn to coat. If needed, thicken with a little cornflour slurry.",
+        "zh": "小心取出牛肋骨及月桂葉。選 Sauté，將醬汁煮至濃縮、帶光澤。試味並調整鹹度，最後拌入牛油，再放回牛肋骨，讓表面均勻沾上醬汁。如有需要，可加入少量生粉水調稠。"
+      },
+      {
+        "title": {
+          "en": "Cook the rice and serve",
+          "zh": "煮飯及上碟"
+        },
+        "en": "Cook the rice separately. Serve the tender short ribs and vegetables over or alongside hot rice, with plenty of red wine gravy.",
+        "zh": "白飯另外煮熟。將燉至軟腍的牛肋骨及蔬菜配熱白飯上碟，淋上充足紅酒醬汁。"
+      }
+    ],
+    "notes": {
+      "en": "The stated 400–500 g includes the bones, so the edible meat portion will be smaller. Short rib ends vary in size and thickness; if the meat is not tender after pressure cooking, cook for a further 5–10 minutes on High Pressure. Keep the vegetables chunky because they soften considerably. Always follow the minimum thin-liquid requirement for your exact Instant Pot model.",
+      "zh": "400–500克重量包括骨頭，實際可食用肉量會較少。牛肋骨邊大小及厚薄不一，如高壓煮後仍未夠腍，可再以 High Pressure 加煮5–10分鐘。蔬菜不要切得太細，因為壓煮後會大幅軟化。液體量必須符合所用 Instant Pot 型號的最低要求。"
+    }
   }
 ]
