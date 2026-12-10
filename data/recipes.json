@@ -18348,5 +18348,241 @@
       "en": "The stated 400–500 g includes the bones, so the edible meat portion will be smaller. Short rib ends vary in size and thickness; if the meat is not tender after pressure cooking, cook for a further 5–10 minutes on High Pressure. Keep the vegetables chunky because they soften considerably. Always follow the minimum thin-liquid requirement for your exact Instant Pot model.",
       "zh": "400–500克重量包括骨頭，實際可食用肉量會較少。牛肋骨邊大小及厚薄不一，如高壓煮後仍未夠腍，可再以 High Pressure 加煮5–10分鐘。蔬菜不要切得太細，因為壓煮後會大幅軟化。液體量必須符合所用 Instant Pot 型號的最低要求。"
     }
+  },
+  {
+    "id": "portuguese-curry-lamb-potato-rice",
+    "title": {
+      "en": "Hong Kong-style Portuguese curry lamb & potato rice",
+      "zh": "港式葡汁羊肉薯仔飯"
+    },
+    "cuisine": {
+      "en": "Hong Kong–Macanese",
+      "zh": "港式／澳門風味"
+    },
+    "type": {
+      "en": "Main",
+      "zh": "主菜"
+    },
+    "baseServings": 3,
+    "minutes": 55,
+    "added": "2026-12-10",
+    "tags": [
+      "lamb",
+      "curry",
+      "potato",
+      "rice",
+      "Portuguese sauce"
+    ],
+    "ingredients": [
+      {
+        "name": {
+          "en": "Lamb chops, bone-in (debone after weighing)",
+          "zh": "有骨羊扒（去骨後使用）"
+        },
+        "amount": "340 g"
+      },
+      {
+        "name": {
+          "en": "Beef slices",
+          "zh": "牛肉片"
+        },
+        "amount": "100 g"
+      },
+      {
+        "name": {
+          "en": "Lamb slices",
+          "zh": "羊肉片"
+        },
+        "amount": "100 g"
+      },
+      {
+        "name": {
+          "en": "Potatoes, peeled and diced",
+          "zh": "薯仔（去皮切粒）"
+        },
+        "amount": "250–300 g"
+      },
+      {
+        "name": {
+          "en": "Yellow bell pepper, diced",
+          "zh": "黃燈籠椒（切件）"
+        },
+        "amount": "1"
+      },
+      {
+        "name": {
+          "en": "Onion, diced",
+          "zh": "洋蔥（切粒）"
+        },
+        "amount": "150 g"
+      },
+      {
+        "name": {
+          "en": "Garlic, minced",
+          "zh": "蒜蓉"
+        },
+        "amount": "1 tbsp"
+      },
+      {
+        "name": {
+          "en": "Butter",
+          "zh": "牛油"
+        },
+        "amount": "30 g"
+      },
+      {
+        "name": {
+          "en": "Curry powder",
+          "zh": "咖喱粉"
+        },
+        "amount": "2 tsp"
+      },
+      {
+        "name": {
+          "en": "Turmeric",
+          "zh": "黃薑粉"
+        },
+        "amount": "½ tsp"
+      },
+      {
+        "name": {
+          "en": "Plain flour",
+          "zh": "中筋麵粉"
+        },
+        "amount": "20 g"
+      },
+      {
+        "name": {
+          "en": "Coconut milk",
+          "zh": "椰奶"
+        },
+        "amount": "200 ml"
+      },
+      {
+        "name": {
+          "en": "Chicken stock",
+          "zh": "雞湯"
+        },
+        "amount": "250 ml"
+      },
+      {
+        "name": {
+          "en": "Double cream",
+          "zh": "雙忌廉"
+        },
+        "amount": "100 ml"
+      },
+      {
+        "name": {
+          "en": "Evaporated milk",
+          "zh": "淡奶"
+        },
+        "amount": "80 ml"
+      },
+      {
+        "name": {
+          "en": "Grated cheese",
+          "zh": "芝士（刨碎）"
+        },
+        "amount": "30 g"
+      },
+      {
+        "name": {
+          "en": "Sugar",
+          "zh": "糖"
+        },
+        "amount": "1 tsp"
+      },
+      {
+        "name": {
+          "en": "Chicken powder",
+          "zh": "雞粉"
+        },
+        "amount": "½ tsp"
+      },
+      {
+        "name": {
+          "en": "Peanut butter, optional",
+          "zh": "花生醬（可選）"
+        },
+        "amount": "1 tsp"
+      },
+      {
+        "name": {
+          "en": "Salt and white pepper",
+          "zh": "鹽及白胡椒粉"
+        },
+        "amount": "to taste"
+      },
+      {
+        "name": {
+          "en": "Uncooked rice",
+          "zh": "白米（生米）"
+        },
+        "amount": "225 g"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "en": "Prepare the meat and vegetables",
+          "zh": "處理肉類及蔬菜"
+        },
+        "en": "Debone the 340 g lamb chops and cut the meat into bite-sized pieces; the boneless yield is approximately 240 g. Keep the bones for stock if desired. Dice the onion, potatoes and yellow pepper. Pat all meat dry.",
+        "zh": "將340克有骨羊扒起肉，切成一口大小，去骨後肉量約240克；羊骨可留作熬湯。洋蔥、薯仔及黃燈籠椒切件，所有肉類用廚房紙印乾。"
+      },
+      {
+        "title": {
+          "en": "Brown the potatoes and lamb",
+          "zh": "煎香薯仔及羊肉"
+        },
+        "en": "Heat a little oil in a large deep pan. Fry the potatoes for 5–6 minutes until lightly golden on the outside; remove. Season and sear the fresh lamb pieces until browned, then remove. Quickly toss the beef and lamb slices until about 70% cooked; remove and keep separate so they do not overcook.",
+        "zh": "深鑊燒少許油，薯仔煎約5–6分鐘至表面微金黃，盛起。羊肉粒調味後煎至表面上色，盛起。牛肉片及羊肉片快速略炒至約七成熟，分開盛起，避免之後煮得過熟。"
+      },
+      {
+        "title": {
+          "en": "Build the Portuguese curry base",
+          "zh": "炒香葡汁咖喱底"
+        },
+        "en": "Melt the butter over medium-low heat. Add onion and cook until softened, then add garlic, curry powder and turmeric; stir until fragrant. Sprinkle in the flour and cook for 1 minute to form a roux, without letting it brown too deeply.",
+        "zh": "以中小火融化牛油，加入洋蔥炒至軟身，再加入蒜蓉、咖喱粉及黃薑粉炒香。撒入麵粉拌炒約1分鐘，形成麵糊，不要炒至過深啡色。"
+      },
+      {
+        "title": {
+          "en": "Make the rich sauce",
+          "zh": "煮濃郁葡汁"
+        },
+        "en": "Gradually whisk in the chicken stock until smooth, then add coconut milk, double cream and evaporated milk. Stir in sugar, chicken powder and optional peanut butter. Simmer gently for 3–4 minutes until smooth and lightly thickened; add a splash of stock or water if it becomes too thick.",
+        "zh": "逐少加入雞湯並不停攪拌至順滑，再加入椰奶、雙忌廉及淡奶。拌入糖、雞粉及可選花生醬，小火煮3–4分鐘至順滑並略為濃稠；如太稠可加少量雞湯或水調整。"
+      },
+      {
+        "title": {
+          "en": "Simmer the potatoes and fresh lamb",
+          "zh": "燴煮薯仔及羊肉"
+        },
+        "en": "Return the potatoes and browned lamb to the sauce. Cover and simmer gently for 12–15 minutes, stirring occasionally, until the potatoes are nearly tender and the lamb is cooked. Add the yellow pepper for the final 4–5 minutes so it retains some bite.",
+        "zh": "將薯仔及煎香羊肉放回醬汁，蓋上鍋蓋以小火燴煮12–15分鐘，間中攪拌，直至薯仔接近軟熟及羊肉煮熟。最後4–5分鐘加入黃燈籠椒，保留少許爽口口感。"
+      },
+      {
+        "title": {
+          "en": "Finish the sliced meats and cheese",
+          "zh": "加入火鍋肉片及芝士"
+        },
+        "en": "Stir in the beef and lamb slices and simmer briefly until fully cooked. Add the grated cheese and stir until melted. Taste and adjust with salt and white pepper. Keep the sauce generous and slightly loose for serving with rice.",
+        "zh": "加入牛肉片及羊肉片，短時間煮至完全熟透。加入刨碎芝士，攪拌至融化。試味後以鹽及白胡椒粉調整；醬汁要保留充足份量及流動感，方便拌飯。"
+      },
+      {
+        "title": {
+          "en": "Serve",
+          "zh": "上碟"
+        },
+        "en": "Cook the rice separately and divide between 3 bowls. Spoon the lamb, beef, potatoes and plenty of Portuguese curry sauce over the rice. For a baked-rice finish, transfer to an ovenproof dish, top with a little extra cheese and bake at 220°C for 8–10 minutes until bubbling and lightly golden.",
+        "zh": "白飯另外煮熟，分成3碗。將羊肉、牛肉、薯仔及大量葡汁淋在飯面。如想做焗飯，可轉入焗盤，面層加少許芝士，以220°C焗8–10分鐘至醬汁冒泡及表面微金黃。"
+      }
+    ],
+    "notes": {
+      "en": "The 340 g lamb chop weight includes bones; the recipe assumes approximately 240 g edible lamb after deboning. The beef and lamb slices are added near the end because they are thin and cook quickly. Keep the sauce plentiful for rice.",
+      "zh": "羊扒340克為連骨重量，去骨後約有240克羊肉。牛肉片及羊肉片較薄，應在最後才加入，避免煮得過熟。這款葡汁飯要保留充足醬汁，方便拌飯。"
+    }
   }
 ]
