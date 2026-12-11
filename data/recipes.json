@@ -18584,5 +18584,136 @@
       "en": "The 340 g lamb chop weight includes bones; the recipe assumes approximately 240 g edible lamb after deboning. The beef and lamb slices are added near the end because they are thin and cook quickly. Keep the sauce plentiful for rice.",
       "zh": "羊扒340克為連骨重量，去骨後約有240克羊肉。牛肉片及羊肉片較薄，應在最後才加入，避免煮得過熟。這款葡汁飯要保留充足醬汁，方便拌飯。"
     }
+  },
+  {
+    "id": "spanish-tortilla-shredded-potato",
+    "title": {
+      "en": "Spanish tortilla with finely shredded potatoes",
+      "zh": "西班牙薯仔蛋餅"
+    },
+    "cuisine": {
+      "en": "Spanish",
+      "zh": "西班牙"
+    },
+    "type": {
+      "en": "Main",
+      "zh": "主菜"
+    },
+    "baseServings": 3,
+    "minutes": 35,
+    "added": "2026-12-11",
+    "tags": [
+      "potato",
+      "eggs",
+      "Spanish",
+      "tortilla",
+      "vegetarian"
+    ],
+    "ingredients": [
+      {
+        "name": {
+          "en": "Maris Piper potatoes, peeled",
+          "zh": "Maris Piper 薯仔（去皮）"
+        },
+        "amount": "450 g"
+      },
+      {
+        "name": {
+          "en": "Large eggs",
+          "zh": "大雞蛋"
+        },
+        "amount": "5"
+      },
+      {
+        "name": {
+          "en": "Onion, thinly sliced",
+          "zh": "洋蔥（切薄片）"
+        },
+        "amount": "120 g"
+      },
+      {
+        "name": {
+          "en": "Olive oil",
+          "zh": "橄欖油"
+        },
+        "amount": "100–120 ml, plus 1 tbsp for the pan"
+      },
+      {
+        "name": {
+          "en": "Salt",
+          "zh": "鹽"
+        },
+        "amount": "¾ tsp"
+      },
+      {
+        "name": {
+          "en": "Black pepper",
+          "zh": "黑椒"
+        },
+        "amount": "to taste"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "en": "Prepare the potatoes",
+          "zh": "處理薯仔"
+        },
+        "en": "Peel the Maris Piper potatoes and coarsely shred them using the large holes of a grater. Do not rinse; gently squeeze out excess moisture with your hands or a clean kitchen towel.",
+        "zh": "Maris Piper 薯仔去皮，用刨絲器的大孔刨成較幼的薯絲。不要沖洗，以雙手或乾淨廚房布輕輕擠走多餘水分。"
+      },
+      {
+        "title": {
+          "en": "Soften the onion",
+          "zh": "炒軟洋蔥"
+        },
+        "en": "Heat the olive oil in a wide non-stick or frying pan over medium-low heat. Add the onion and cook for 3–4 minutes until softened but not browned.",
+        "zh": "平底鑊加入橄欖油，以中小火加熱，加入洋蔥炒約3–4分鐘至軟身，不要炒至焦黃。"
+      },
+      {
+        "title": {
+          "en": "Cook the shredded potatoes",
+          "zh": "煮薯絲"
+        },
+        "en": "Add the shredded potatoes and salt. Gently turn and cook over medium-low heat for 8–12 minutes, until tender. Avoid crisping or browning them heavily. Drain off the excess oil and allow the potato mixture to cool slightly.",
+        "zh": "加入薯絲及鹽，以中小火輕輕翻拌煮8–12分鐘至軟熟，避免煎至香脆或過度上色。瀝走多餘橄欖油，讓薯仔洋蔥稍為放涼。"
+      },
+      {
+        "title": {
+          "en": "Combine with the eggs",
+          "zh": "混合蛋液"
+        },
+        "en": "Beat the eggs in a large bowl with black pepper. Fold in the warm potato and onion mixture until evenly coated. Leave to rest for 5 minutes so the potatoes absorb some egg.",
+        "zh": "大碗內打勻雞蛋，加入黑椒，再拌入微暖的薯仔洋蔥至均勻沾上蛋液。靜置5分鐘，讓薯仔吸收部分蛋液。"
+      },
+      {
+        "title": {
+          "en": "Cook the first side",
+          "zh": "煎第一面"
+        },
+        "en": "Heat 1 tbsp olive oil in a 20–22 cm non-stick frying pan over medium-low heat. Pour in the mixture and level it gently. Cook for 3–4 minutes, loosening the edge with a spatula as it sets. Keep the heat moderate so the base colours without burning while the centre begins to set.",
+        "zh": "20–22厘米不黏平底鑊加入1湯匙橄欖油，以中小火加熱。倒入蛋薯混合物並輕輕抹平，煎約3–4分鐘；蛋餅邊緣凝固時可用鑊鏟輕輕鬆開。保持中小火，令底部上色而不燒焦，中心亦開始凝固。"
+      },
+      {
+        "title": {
+          "en": "Flip and finish",
+          "zh": "反轉煎熟"
+        },
+        "en": "Place a large flat plate over the pan and carefully invert the tortilla onto it. Slide it back into the pan with the uncooked side down. Cook for another 2–3 minutes, until set to your preferred doneness.",
+        "zh": "用大平碟蓋住平底鑊，小心將蛋餅反轉到碟上，再滑回鑊中，未熟的一面向下。再煎約2–3分鐘，至達到喜歡的熟度。"
+      },
+      {
+        "title": {
+          "en": "Rest and serve",
+          "zh": "靜置及上碟"
+        },
+        "en": "Transfer to a plate and rest for 5–10 minutes before slicing. Serve warm or at room temperature.",
+        "zh": "將蛋餅盛起，靜置5–10分鐘後切件。可趁暖享用，亦可放至室溫後食用。"
+      }
+    ],
+    "notes": {
+      "en": "Use Maris Piper potatoes for a soft, fluffy texture. Keep the potatoes finely shredded rather than sliced, and do not rinse them after shredding. The tortilla can be cooked slightly longer on the second side if you prefer the centre fully set.",
+      "zh": "使用 Maris Piper 薯仔，口感較鬆軟。薯仔要刨成幼絲而非切片，刨好後不要沖洗。若喜歡中心完全凝固，可在第二面稍為延長煎煮時間。"
+    }
   }
 ]
