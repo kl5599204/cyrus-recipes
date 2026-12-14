@@ -149,27 +149,27 @@
     },
     "baseServings": 3,
     "minutes": 25,
-    "added": "2026-11-22",
+    "added": "2026-12-13",
     "tags": [
       "pasta",
       "guanciale",
-      "quick"
+      "carbonara"
     ],
     "image": "assets/photos/italian-pasta.jpg",
     "ingredients": [
       {
         "name": {
-          "en": "Spaghetti",
-          "zh": "意粉"
+          "en": "Spaghetti or spaghettoni",
+          "zh": "意大利直身意粉"
         },
         "amount": "300 g"
       },
       {
         "name": {
-          "en": "Guanciale",
-          "zh": "煙頰肉"
+          "en": "Guanciale, diced",
+          "zh": "煙頰肉（切粒）"
         },
-        "amount": "150 g"
+        "amount": "110 g"
       },
       {
         "name": {
@@ -183,82 +183,90 @@
           "en": "Egg yolks",
           "zh": "蛋黃"
         },
-        "amount": "2"
+        "amount": "4"
       },
       {
         "name": {
           "en": "Cheddar, finely grated",
           "zh": "車打芝士（幼刨）"
         },
-        "amount": "70 g"
+        "amount": "65 g"
       },
       {
         "name": {
-          "en": "Double cream, optional",
-          "zh": "雙忌廉（可選）"
+          "en": "Black pepper, freshly ground",
+          "zh": "即磨黑椒"
         },
-        "amount": "40 ml"
-      },
-      {
-        "name": {
-          "en": "Black pepper",
-          "zh": "黑椒"
-        },
-        "amount": "1 tsp"
+        "amount": "1–1½ tsp"
       },
       {
         "name": {
           "en": "Salt for pasta water",
           "zh": "煮意粉用鹽"
         },
-        "amount": "to taste"
+        "amount": "10 g per 1 L water"
+      },
+      {
+        "name": {
+          "en": "Reserved pasta water",
+          "zh": "預留意粉水"
+        },
+        "amount": "400–500 ml"
       }
     ],
     "steps": [
       {
         "title": {
-          "en": "Mix the cheese and eggs",
-          "zh": "混合芝士蛋液"
+          "en": "Prepare the egg and cheese mixture",
+          "zh": "準備蛋芝士醬"
         },
-        "en": "Finely grate the cheddar. Whisk with whole eggs, yolks, cream if using, and plenty of black pepper until smooth.",
-        "zh": "車打芝士幼刨，與全蛋、蛋黃、可選忌廉及黑椒拌勻至順滑。"
+        "en": "Finely grate the cheddar. Whisk it with the 2 whole eggs, 4 egg yolks and black pepper until evenly combined. Set aside.",
+        "zh": "車打芝士幼刨，與2隻全蛋、4隻蛋黃及黑椒拌勻，備用。"
       },
       {
         "title": {
           "en": "Render the guanciale",
           "zh": "煎出煙頰肉油"
         },
-        "en": "Put diced guanciale in a cold pan. Cook over medium-low heat for 7–10 minutes until golden and crisp. Keep the rendered fat in the pan.",
-        "zh": "煙頰肉切粒，冷鍋下鍋，以中小火煎7–10分鐘至金黃香脆，保留鍋中的油。"
+        "en": "Place the diced guanciale in a cold frying pan. Cook over medium-low heat for about 7–10 minutes, stirring occasionally, until the fat renders and the pieces turn golden and crisp. Reserve a little crispy guanciale for topping; leave the rendered fat in the pan.",
+        "zh": "煙頰肉切粒，冷鑊下鍋，以中小火煎約7–10分鐘，間中翻炒至油脂釋出、肉粒金黃香脆。先盛起少量作最後鋪面，鍋中保留煙頰肉油。"
       },
       {
         "title": {
-          "en": "Cook the pasta",
+          "en": "Boil the pasta",
           "zh": "煮意粉"
         },
-        "en": "Boil spaghetti in salted water until al dente. Reserve about 200 ml pasta water, then drain.",
-        "zh": "意粉以鹽水煮至彈牙，留起約200毫升意粉水後瀝乾。"
+        "en": "Bring a large pot of water to the boil and season with 10 g salt per litre. Cook the pasta according to its packet instructions, but start checking at 8 minutes; this pasta is expected to take around 9–11 minutes. Stop about 1 minute before al dente, as it will finish in the pan. Before draining, reserve 400–500 ml pasta water.",
+        "zh": "大鍋水煮滾，按每1公升水加入10克鹽調味。按包裝指示煮意粉，但約第8分鐘開始試口感；這款意粉預計需時約9–11分鐘。比理想彈牙程度早約1分鐘撈起，因為之後會在鑊中完成。瀝乾前預留400–500毫升意粉水。"
       },
       {
         "title": {
-          "en": "Make the sauce",
-          "zh": "拌成醬汁"
+          "en": "Build the pasta and guanciale base",
+          "zh": "拌炒意粉及煙頰肉"
         },
-        "en": "Turn off the heat. Toss pasta in the guanciale fat, wait 30–45 seconds, then add 2–3 tbsp pasta water. Slowly add the egg mixture while tossing. Loosen gradually with pasta water until glossy.",
-        "zh": "熄火後將意粉拌入煙頰肉油，等30–45秒，加入2–3湯匙意粉水。邊拌邊慢慢加入蛋液，再逐少加意粉水至醬汁光亮掛麵。"
+        "en": "Add about 300 ml reserved pasta water to the guanciale pan and bring to a gentle simmer, scraping up the browned flavour from the pan. Add the drained pasta and toss over medium heat for about 1 minute until the pasta is just al dente and the liquid begins to emulsify. Add more pasta water if needed.",
+        "zh": "煙頰肉鑊中加入約300毫升意粉水，輕輕煮滾並刮起鑊底焦香。加入瀝乾的意粉，以中火拌炒約1分鐘，直至意粉剛好彈牙、湯汁開始乳化；如有需要再逐少加意粉水。"
       },
       {
         "title": {
-          "en": "Finish",
-          "zh": "完成"
+          "en": "Create the creamy carbonara sauce",
+          "zh": "拌成卡邦尼醬汁"
         },
-        "en": "Fold in the crispy guanciale and more black pepper. Taste before adding salt; the meat and cheddar are salty.",
-        "zh": "拌入香脆煙頰肉及額外黑椒。先試味才加鹽，煙頰肉和芝士已有鹹味。"
+        "en": "Take the pan completely off the heat and let it cool for 30–60 seconds. Toss continuously while adding the egg and cheddar mixture. Add reserved pasta water a little at a time, tossing until the sauce turns creamy and glossy and coats the pasta. Do not return the pan to direct heat, or the eggs may scramble.",
+        "zh": "將鑊完全離火，靜置約30–60秒。邊不停拌麵，邊加入蛋芝士醬。意粉水逐少加入並持續翻拌，直至醬汁變得濃滑、有光澤並均勻掛在意粉上。不要重新直接加熱，否則蛋液會變成炒蛋。"
+      },
+      {
+        "title": {
+          "en": "Finish and serve",
+          "zh": "完成上碟"
+        },
+        "en": "Divide between 3 plates. Top with the reserved crispy guanciale, extra black pepper and a little grated cheddar. Serve immediately while glossy.",
+        "zh": "分成3碟，鋪上預留的香脆煙頰肉，再加黑椒及少量車打芝士，趁醬汁仍然順滑有光澤時立即享用。"
       }
     ],
     "notes": {
-      "en": "Keep the pan off the heat when adding eggs so they form a creamy sauce rather than scrambled eggs.",
-      "zh": "加入蛋液時必須離火，令蛋液成為忌廉狀醬汁而不是炒蛋。"
+      "en": "This version uses cheddar only, with no cream. The sauce relies on eggs, finely grated cheese, rendered guanciale fat and starchy pasta water. Keep the pan off the heat before adding the egg mixture. Pasta boiling time varies by brand and shape: use the packet as the guide and start checking at 8 minutes; the Colacchio pasta discussed here took an estimated 9–11 minutes.",
+      "zh": "此版本只用車打芝士，不加忌廉。醬汁靠蛋液、幼刨芝士、煙頰肉油及帶澱粉的意粉水乳化。加入蛋液前必須將鑊完全離火。意粉煮食時間因品牌及形狀而異，應以包裝為準；這次討論的 Colacchio 意粉約第8分鐘開始試，估計總煮食時間為9–11分鐘。"
     }
   },
   {
