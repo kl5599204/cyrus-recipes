@@ -21,7 +21,9 @@
       "rice",
       "quick"
     ],
-    "image": "assets/photos/noodles.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Gyuu-don_007.jpg/960px-Gyuu-don_007.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Gyuu-don_007.jpg",
     "ingredients": [
       {
         "name": {
@@ -155,7 +157,9 @@
       "guanciale",
       "carbonara"
     ],
-    "image": "assets/photos/italian-pasta.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Classic-spaghetti-carbonara.jpg/960px-Classic-spaghetti-carbonara.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Classic-spaghetti-carbonara.jpg",
     "ingredients": [
       {
         "name": {
@@ -291,7 +295,9 @@
       "mushroom",
       "rice"
     ],
-    "image": "assets/photos/french.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Baked_Chicken_%C3%A0_la_King_Rice.JPG/960px-Baked_Chicken_%C3%A0_la_King_Rice.JPG",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File%3ABaked_Chicken_%C3%A0_la_King_Rice.JPG",
     "ingredients": [
       {
         "name": {
@@ -447,7 +453,9 @@
       "salad",
       "quick"
     ],
-    "image": "assets/photos/salad.jpg",
+    "image": "https://images.pexels.com/photos/19859318/pexels-photo-19859318/free-photo-of-shrimps-for-dinner.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/19859318/",
     "ingredients": [
       {
         "name": {
@@ -580,7 +588,9 @@
       "mushroom",
       "pasta"
     ],
-    "image": "assets/photos/comfort-food.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Pasta_with_tuna%2C_squash%2C_tomatoes_and_philadelphia_%285896331175%29.jpg/960px-Pasta_with_tuna%2C_squash%2C_tomatoes_and_philadelphia_%285896331175%29.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File%3APasta_with_tuna%2C_squash%2C_tomatoes_and_philadelphia_%285896331175%29.jpg",
     "ingredients": [
       {
         "name": {
@@ -714,7 +724,9 @@
       "soup",
       "vegetarian"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Kulajda_%282%29.jpg/960px-Kulajda_%282%29.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Kulajda_%282%29.jpg",
     "ingredients": [
       {
         "name": {
@@ -841,7 +853,9 @@
       "noodles",
       "spicy"
     ],
-    "image": "assets/photos/noodles.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/ChongQing_Noodles%2C_Sucr%C3%A9pic%C3%A9%2C_Paris_003.jpg/960px-ChongQing_Noodles%2C_Sucr%C3%A9pic%C3%A9%2C_Paris_003.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:ChongQing_Noodles%2C_Sucr%C3%A9pic%C3%A9%2C_Paris_003.jpg",
     "ingredients": [
       {
         "name": {
@@ -989,7 +1003,9 @@
       "make-ahead",
       "side"
     ],
-    "image": "assets/photos/korean.jpg",
+    "image": "https://images.pexels.com/photos/32980754/pexels-photo-32980754/free-photo-of-japanische-sojasauce-marinierte-eier-in-blauer-schussel.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/32980754/",
     "ingredients": [
       {
         "name": {
@@ -1123,7 +1139,9 @@
       "comfort food",
       "rice"
     ],
-    "image": "assets/photos/steak.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Hamburg_steak1.jpg/960px-Hamburg_steak1.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Hamburg_steak1.jpg",
     "ingredients": [
       {
         "name": {
@@ -1250,7 +1268,9 @@
       "one-pot",
       "comfort food"
     ],
-    "image": "assets/photos/comfort-food.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Chicken_fricassee_%283062217256%29.jpg/960px-Chicken_fricassee_%283062217256%29.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_fricassee_%283062217256%29.jpg",
     "ingredients": [
       {
         "name": {
@@ -1370,7 +1390,9 @@
       "curry",
       "pressure cooker"
     ],
-    "image": "assets/photos/hong-kong.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Yellow_Curry_Beef_Brisket_in_Hong_Kong_Fast_Food_Resturant.JPG/960px-Yellow_Curry_Beef_Brisket_in_Hong_Kong_Fast_Food_Resturant.JPG",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yellow_Curry_Beef_Brisket_in_Hong_Kong_Fast_Food_Resturant.JPG",
     "ingredients": [
       {
         "name": {
@@ -1532,7 +1554,9 @@
       "mash",
       "basil butter"
     ],
-    "image": "assets/photos/indian.jpg",
+    "image": "https://images.pexels.com/photos/9213909/pexels-photo-9213909.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/a-plate-of-vegetable-salad-with-chicken-and-mashed-potato-9213909/",
     "ingredients": [
       {
         "name": {
@@ -1652,7 +1676,9 @@
       "risotto",
       "pork"
     ],
-    "image": "assets/photos/risotto.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Mushroom_and_Leek_Risotto_%2849535206656%29.jpg/960px-Mushroom_and_Leek_Risotto_%2849535206656%29.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mushroom_and_Leek_Risotto_(49535206656).jpg",
     "ingredients": [
       {
         "name": {
@@ -1808,7 +1834,9 @@
       "risotto",
       "vegetarian"
     ],
-    "image": "assets/photos/risotto.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Risotto_Weihnachten_2020_13.jpg/960px-Risotto_Weihnachten_2020_13.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Risotto_Weihnachten_2020_13.jpg",
     "ingredients": [
       {
         "name": {
@@ -1950,7 +1978,9 @@
       "lasagne",
       "oven"
     ],
-    "image": "assets/photos/italian-pasta.jpg",
+    "image": "https://images.pexels.com/photos/13823542/pexels-photo-13823542.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/13823542/",
     "ingredients": [
       {
         "name": {
@@ -2126,7 +2156,9 @@
       "rice",
       "coconut"
     ],
-    "image": "assets/photos/hong-kong.jpg",
+    "image": "https://images.pexels.com/photos/35629938/pexels-photo-35629938.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/35629938/",
     "ingredients": [
       {
         "name": {
@@ -2268,7 +2300,9 @@
       "ginger",
       "sauce"
     ],
-    "image": "assets/photos/roast-chicken.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Hoinanese_rice_in_local_restaurant.jpg/960px-Hoinanese_rice_in_local_restaurant.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Hoinanese_rice_in_local_restaurant.jpg",
     "ingredients": [
       {
         "name": {
@@ -2432,7 +2466,9 @@
       "curry",
       "radish"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Fishball.jpg/960px-Fishball.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Fishball.jpg",
     "ingredients": [
       {
         "name": {
@@ -2624,7 +2660,9 @@
       "stir-fry",
       "black-bean"
     ],
-    "image": "assets/photos/noodles.jpg",
+    "image": "https://images.pexels.com/photos/28895978/pexels-photo-28895978.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/28895978/",
     "ingredients": [
       {
         "name": {
@@ -2823,7 +2861,9 @@
       "side",
       "rice-friendly"
     ],
-    "image": "assets/photos/noodles.jpg",
+    "image": "https://images.pexels.com/photos/36608305/pexels-photo-36608305.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/36608305/",
     "ingredients": [
       {
         "name": {
@@ -2994,7 +3034,9 @@
       "quick",
       "creamy"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://images.pexels.com/photos/31637791/pexels-photo-31637791.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/31637791/",
     "ingredients": [
       {
         "name": {
@@ -3158,7 +3200,9 @@
       "honey",
       "black pepper"
     ],
-    "image": "assets/photos/hong-kong.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Black-Pepper_Beef_%28Sapi_Lada_Hitam%29%2C_One_Two_Restaurant%2C_Yogyakarta.jpg/960px-Black-Pepper_Beef_%28Sapi_Lada_Hitam%29%2C_One_Two_Restaurant%2C_Yogyakarta.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Black-Pepper_Beef_%28Sapi_Lada_Hitam%29%2C_One_Two_Restaurant%2C_Yogyakarta.jpg",
     "ingredients": [
       {
         "name": {
@@ -3357,7 +3401,9 @@
       "mushroom",
       "vegetarian option"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://images.pexels.com/photos/16845652/pexels-photo-16845652.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/16845652/",
     "ingredients": [
       {
         "name": {
@@ -3535,7 +3581,9 @@
       "scallion",
       "seafood"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://images.pexels.com/photos/6280788/pexels-photo-6280788.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/6280788/",
     "ingredients": [
       {
         "name": {
@@ -3720,7 +3768,9 @@
       "egg",
       "rice"
     ],
-    "image": "assets/photos/tomato-beef-egg-rice.jpg",
+    "image": "https://images.pexels.com/photos/29529570/pexels-photo-29529570/free-photo-of-delicious-chinese-tomato-and-egg-stir-fry.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/29529570/",
     "ingredients": [
       {
         "name": {
@@ -3862,7 +3912,9 @@
       "rice",
       "café"
     ],
-    "image": "assets/photos/corn-pork-rice.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/HK_restaurant_Cafe_de_Coral_food_%E7%B2%9F%E7%B1%B3%E9%AD%9A%E6%A0%81%E9%A3%AF_fish_fillet_with_sweet_corn_sauce_n_rice_October_2025_N13P_04.jpg/960px-HK_restaurant_Cafe_de_Coral_food_%E7%B2%9F%E7%B1%B3%E9%AD%9A%E6%A0%81%E9%A3%AF_fish_fillet_with_sweet_corn_sauce_n_rice_October_2025_N13P_04.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:HK_restaurant_Cafe_de_Coral_food_%E7%B2%9F%E7%B1%B3%E9%AD%9A%E6%A0%81%E9%A3%AF_fish_fillet_with_sweet_corn_sauce_n_rice_October_2025_N13P_04.jpg",
     "ingredients": [
       {
         "name": {
@@ -4003,7 +4055,9 @@
       "crispy",
       "sweet and sour"
     ],
-    "image": "assets/photos/sweet-sour-pork.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Sweet-and-sour_pork.jpg/960px-Sweet-and-sour_pork.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sweet-and-sour_pork.jpg",
     "ingredients": [
       {
         "name": {
@@ -4172,7 +4226,9 @@
       "shrimp paste",
       "steamed"
     ],
-    "image": "assets/photos/steamed-pork-shrimp-paste.jpg",
+    "image": "https://images.pexels.com/photos/13774718/pexels-photo-13774718.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/13774718/",
     "ingredients": [
       {
         "name": {
@@ -4298,7 +4354,9 @@
       "spicy",
       "one-pot"
     ],
-    "image": "assets/photos/hong-kong.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/HK_TST_%E6%A0%BC%E8%98%AD%E4%B8%AD%E5%BF%83_Grand_Centre_%E5%AE%B6%E5%AB%82_%E9%9B%9E%E7%85%B2%E7%81%AB%E9%8D%8B_Home_Sister_Family_Hotpot_Restaurant_%E9%9B%9E%E7%85%B2_%E7%81%AB%E9%8D%8B_Chicken_March_2023_Px3_03.jpg/960px-HK_TST_%E6%A0%BC%E8%98%AD%E4%B8%AD%E5%BF%83_Grand_Centre_%E5%AE%B6%E5%AB%82_%E9%9B%9E%E7%85%B2%E7%81%AB%E9%8D%8B_Home_Sister_Family_Hotpot_Restaurant_%E9%9B%9E%E7%85%B2_%E7%81%AB%E9%8D%8B_Chicken_March_2023_Px3_03.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File%3AHK_TST_%E6%A0%BC%E8%98%AD%E4%B8%AD%E5%BF%83_Grand_Centre_%E5%AE%B6%E5%AB%82_%E9%9B%9E%E7%85%B2%E7%81%AB%E9%8D%8B_Home_Sister_Family_Hotpot_Restaurant_%E9%9B%9E%E7%85%B2_%E7%81%AB%E9%8D%8B_Chicken_March_2023_Px3_03.jpg",
     "ingredients": [
       {
         "name": {
@@ -4426,7 +4484,9 @@
       "rice",
       "steamed"
     ],
-    "image": "assets/photos/hong-kong.jpg",
+    "image": "https://images.pexels.com/photos/5152271/pexels-photo-5152271.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/5152271/",
     "ingredients": [
       {
         "name": {
@@ -4561,7 +4621,9 @@
       "soup",
       "vermicelli"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Wonton_Noodle_Soup_01.jpg/960px-Wonton_Noodle_Soup_01.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Wonton_Noodle_Soup_01.jpg",
     "ingredients": [
       {
         "name": {
@@ -4688,7 +4750,9 @@
       "salted fish",
       "steamed"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/%E7%8B%AE%E5%AD%90%E5%A4%B401_%285935161191%29.jpg/960px-%E7%8B%AE%E5%AD%90%E5%A4%B401_%285935161191%29.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%8B%AE%E5%AD%90%E5%A4%B401_%285935161191%29.jpg",
     "ingredients": [
       {
         "name": {
@@ -4815,7 +4879,9 @@
       "oyster sauce",
       "quick"
     ],
-    "image": "assets/photos/noodles.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/A_Lo_mein_with_shrimp_roe_at_Ho_To_Tai_Chinese_Noodle_Shop.jpg/960px-A_Lo_mein_with_shrimp_roe_at_Ho_To_Tai_Chinese_Noodle_Shop.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File%3AA_Lo_mein_with_shrimp_roe_at_Ho_To_Tai_Chinese_Noodle_Shop.jpg",
     "ingredients": [
       {
         "name": {
@@ -4941,7 +5007,9 @@
       "garlic",
       "quick"
     ],
-    "image": "assets/photos/noodles.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Fish_ball_soup_noodle.jpg/960px-Fish_ball_soup_noodle.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Fish_ball_soup_noodle.jpg",
     "ingredients": [
       {
         "name": {
@@ -5075,7 +5143,9 @@
       "noodles",
       "spicy"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://images.pexels.com/photos/28643542/pexels-photo-28643542.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/28643542/",
     "ingredients": [
       {
         "name": {
@@ -5201,7 +5271,9 @@
       "vegetables",
       "rice"
     ],
-    "image": "assets/photos/hong-kong.jpg",
+    "image": "https://images.pexels.com/photos/34613221/pexels-photo-34613221.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/th-th/photo/34613221/",
     "ingredients": [
       {
         "name": {
@@ -5342,7 +5414,9 @@
       "egg",
       "rice"
     ],
-    "image": "assets/photos/sushi.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Oyakodon_003.jpg/960px-Oyakodon_003.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Oyakodon_003.jpg",
     "ingredients": [
       {
         "name": {
@@ -5469,7 +5543,9 @@
       "curry",
       "rice"
     ],
-    "image": "assets/photos/sushi.jpg",
+    "image": "https://images.pexels.com/photos/29089211/pexels-photo-29089211/free-photo-of-delicious-japanese-curry-rice-with-chicken.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/29089211/",
     "ingredients": [
       {
         "name": {
@@ -5596,7 +5672,9 @@
       "salad",
       "mayonnaise"
     ],
-    "image": "assets/photos/salad.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Potato_salad_in_Japan.jpg/960px-Potato_salad_in_Japan.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Potato_salad_in_Japan.jpg",
     "ingredients": [
       {
         "name": {
@@ -5716,7 +5794,9 @@
       "soy milk",
       "cucumber"
     ],
-    "image": "assets/photos/korean.jpg",
+    "image": "https://images.pexels.com/photos/5338146/pexels-photo-5338146.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/5338146/",
     "ingredients": [
       {
         "name": {
@@ -5828,7 +5908,9 @@
       "gochujang",
       "cold"
     ],
-    "image": "assets/photos/korean.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Korean_noodle-Bibim_guksu-02.jpg/960px-Korean_noodle-Bibim_guksu-02.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_noodle-Bibim_guksu-02.jpg",
     "ingredients": [
       {
         "name": {
@@ -5948,7 +6030,9 @@
       "kimchi",
       "quick"
     ],
-    "image": "assets/photos/korean.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Korean_Kimchi_fried_rice.jpg/960px-Korean_Kimchi_fried_rice.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_Kimchi_fried_rice.jpg",
     "ingredients": [
       {
         "name": {
@@ -6067,7 +6151,9 @@
       "pasta",
       "side"
     ],
-    "image": "assets/photos/comfort-food.jpg",
+    "image": "https://images.pexels.com/photos/32083398/pexels-photo-32083398.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/32083398/",
     "ingredients": [
       {
         "name": {
@@ -6195,7 +6281,9 @@
       "bacon",
       "spicy"
     ],
-    "image": "assets/photos/korean.jpg",
+    "image": "https://images.pexels.com/photos/34433615/pexels-photo-34433615/free-photo-of-creamy-seafood-pasta-with-mussels-and-squid.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/creamy-seafood-pasta-with-mussels-and-squid-34433615/",
     "ingredients": [
       {
         "name": {
@@ -6380,7 +6468,9 @@
       "pasta",
       "cream"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://images.pexels.com/photos/4374561/pexels-photo-4374561.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/4374561/",
     "ingredients": [
       {
         "name": {
@@ -6522,7 +6612,9 @@
       "seafood",
       "one-pan"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Paella_%28Large%29.jpg/960px-Paella_%28Large%29.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Paella_%28Large%29.jpg",
     "ingredients": [
       {
         "name": {
@@ -6685,7 +6777,9 @@
       "soup",
       "cream"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Tomato_soup.jpg/960px-Tomato_soup.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/Category:Tomato_soup?uselang=it",
     "ingredients": [
       {
         "name": {
@@ -6819,7 +6913,9 @@
       "soup",
       "roasted"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Butternut_squash_orange_soup_%283868271491%29.jpg/960px-Butternut_squash_orange_soup_%283868271491%29.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File%3AButternut_squash_orange_soup_%283868271491%29.jpg",
     "ingredients": [
       {
         "name": {
@@ -6946,7 +7042,9 @@
       "rosemary",
       "pan-seared"
     ],
-    "image": "assets/photos/steak.jpg",
+    "image": "https://images.pexels.com/photos/8840896/pexels-photo-8840896.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/8840896/",
     "ingredients": [
       {
         "name": {
@@ -7067,7 +7165,9 @@
       "tomato",
       "cream"
     ],
-    "image": "assets/photos/indian.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Chicken_makhani.jpg/960px-Chicken_makhani.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_makhani.jpg",
     "ingredients": [
       {
         "name": {
@@ -7271,7 +7371,9 @@
       "soup",
       "cream"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://images.pexels.com/photos/5644945/pexels-photo-5644945.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/5644945/",
     "ingredients": [
       {
         "name": {
@@ -7398,7 +7500,9 @@
       "soup",
       "cheese"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Zwiebelsuppe-RZ.jpg/960px-Zwiebelsuppe-RZ.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Zwiebelsuppe-RZ.jpg",
     "ingredients": [
       {
         "name": {
@@ -7533,7 +7637,9 @@
       "vegetables",
       "tomato"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Borscht_served.jpg/960px-Borscht_served.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Borscht_served.jpg",
     "ingredients": [
       {
         "name": {
@@ -7725,7 +7831,9 @@
       "white wine",
       "cream"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Mussels_cooked_on_white_wine_and_cream_01.jpg/960px-Mussels_cooked_on_white_wine_and_cream_01.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mussels_cooked_on_white_wine_and_cream_01.jpg",
     "ingredients": [
       {
         "name": {
@@ -7853,7 +7961,9 @@
       "potato",
       "cream"
     ],
-    "image": "assets/photos/steak.jpg",
+    "image": "https://images.pexels.com/photos/8753788/pexels-photo-8753788.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/8753788/",
     "ingredients": [
       {
         "name": {
@@ -8002,7 +8112,9 @@
       "poke",
       "bowl"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://images.pexels.com/photos/15913453/pexels-photo-15913453/free-photo-of-bowl-of-food.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/poke-bowl-with-salmon-15913452/",
     "ingredients": [
       {
         "name": {
@@ -8151,7 +8263,9 @@
       "miso",
       "soup"
     ],
-    "image": "assets/photos/noodles.jpg",
+    "image": "https://images.pexels.com/photos/5339078/pexels-photo-5339078.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/5339078/",
     "ingredients": [
       {
         "name": {
@@ -8307,7 +8421,9 @@
       "vegetables",
       "doenjang"
     ],
-    "image": "assets/photos/korean.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Dolsot-bibimbap.jpg/960px-Dolsot-bibimbap.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Dolsot-bibimbap.jpg",
     "ingredients": [
       {
         "name": {
@@ -8484,7 +8600,9 @@
       "tofu",
       "soup"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://images.pexels.com/videos/5337020/pexels-photo-5337020.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/video/person-serving-a-food-5337013/",
     "ingredients": [
       {
         "name": {
@@ -8618,7 +8736,9 @@
       "doenjang",
       "soup"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Sigeumchi-doenjang-guk.jpg/960px-Sigeumchi-doenjang-guk.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sigeumchi-doenjang-guk.jpg",
     "ingredients": [
       {
         "name": {
@@ -8723,7 +8843,9 @@
       "spicy",
       "stir-fry"
     ],
-    "image": "assets/photos/korean.jpg",
+    "image": "https://images.pexels.com/photos/5774159/pexels-photo-5774159.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/5774159/",
     "ingredients": [
       {
         "name": {
@@ -8865,7 +8987,9 @@
       "glass noodles",
       "braise"
     ],
-    "image": "assets/photos/korean.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Korean_cuisine-Andong_jjimdak-01.jpg/960px-Korean_cuisine-Andong_jjimdak-01.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Andong_jjimdak-01.jpg",
     "ingredients": [
       {
         "name": {
@@ -9020,7 +9144,9 @@
       "short ribs",
       "soup"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Galbitang_%EA%B0%88%EB%B9%84%ED%83%95_beeniru.jpg/960px-Galbitang_%EA%B0%88%EB%B9%84%ED%83%95_beeniru.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Galbitang_%EA%B0%88%EB%B9%84%ED%83%95_beeniru.jpg",
     "ingredients": [
       {
         "name": {
@@ -9147,7 +9273,9 @@
       "satay",
       "vegetables"
     ],
-    "image": "assets/photos/hong-kong.jpg",
+    "image": "https://images.pexels.com/photos/31867670/pexels-photo-31867670.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/id-id/foto/31867670/",
     "ingredients": [
       {
         "name": {
@@ -9289,7 +9417,9 @@
       "baked",
       "cheese"
     ],
-    "image": "assets/photos/hong-kong.jpg",
+    "image": "https://images.pexels.com/photos/5305424/pexels-photo-5305424.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/5305424/",
     "ingredients": [
       {
         "name": {
@@ -9465,7 +9595,9 @@
       "tomato",
       "cream"
     ],
-    "image": "assets/photos/italian-pasta.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Mashed_potato_gnocchi_and_vodka_sauce.jpg/960px-Mashed_potato_gnocchi_and_vodka_sauce.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mashed_potato_gnocchi_and_vodka_sauce.jpg",
     "ingredients": [
       {
         "name": {
@@ -9593,7 +9725,9 @@
       "garlic",
       "quick"
     ],
-    "image": "assets/photos/italian-pasta.jpg",
+    "image": "https://images.pexels.com/photos/30217392/pexels-photo-30217392.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/30217392/",
     "ingredients": [
       {
         "name": {
@@ -9713,7 +9847,9 @@
       "bacon",
       "cream"
     ],
-    "image": "assets/photos/comfort-food.jpg",
+    "image": "https://images.pexels.com/photos/29039085/pexels-photo-29039085/free-photo-of-creamy-spaghetti-carbonara-in-ceramic-dish.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/29039085/",
     "ingredients": [
       {
         "name": {
@@ -9834,7 +9970,9 @@
       "peri-peri",
       "spicy"
     ],
-    "image": "assets/photos/comfort-food.jpg",
+    "image": "https://images.pexels.com/photos/27061057/pexels-photo-27061057/free-photo-of-pasta-and-bread-served-in-a-restaurant.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/27061057/",
     "ingredients": [
       {
         "name": {
@@ -9969,7 +10107,9 @@
       "pasta",
       "seafood"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Local_style_seafood_pasta_with_cream_sauce_in_Hong_Kong.jpg/960px-Local_style_seafood_pasta_with_cream_sauce_in_Hong_Kong.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Local_style_seafood_pasta_with_cream_sauce_in_Hong_Kong.jpg",
     "ingredients": [
       {
         "name": {
@@ -10103,7 +10243,9 @@
       "pasta",
       "seafood broth"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://images.pexels.com/photos/31779535/pexels-photo-31779535.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/31779535/",
     "ingredients": [
       {
         "name": {
@@ -10244,7 +10386,9 @@
       "pepper",
       "purée"
     ],
-    "image": "assets/photos/steak.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Milestone_-_Top_Sirloin_with_Peppercorn_Sauce_%285853156226%29.jpg/960px-Milestone_-_Top_Sirloin_with_Peppercorn_Sauce_%285853156226%29.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Milestone_-_Top_Sirloin_with_Peppercorn_Sauce_%285853156226%29.jpg",
     "ingredients": [
       {
         "name": {
@@ -10371,7 +10515,9 @@
       "pan-seared",
       "orange"
     ],
-    "image": "assets/photos/roast-chicken.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Magret_de_canard_02.jpg/960px-Magret_de_canard_02.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Magret_de_canard_02.jpg",
     "ingredients": [
       {
         "name": {
@@ -10491,7 +10637,9 @@
       "rosemary",
       "roast"
     ],
-    "image": "assets/photos/steak.jpg",
+    "image": "https://images.pexels.com/photos/29908554/pexels-photo-29908554.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/29908554/",
     "ingredients": [
       {
         "name": {
@@ -10604,7 +10752,9 @@
       "red wine",
       "braise"
     ],
-    "image": "assets/photos/steak.jpg",
+    "image": "https://images.pexels.com/photos/18213950/pexels-photo-18213950.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/18213950/",
     "ingredients": [
       {
         "name": {
@@ -10746,7 +10896,9 @@
       "red wine",
       "braise"
     ],
-    "image": "assets/photos/roast-chicken.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Rabada01.jpg/960px-Rabada01.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Rabada01.jpg",
     "ingredients": [
       {
         "name": {
@@ -10894,7 +11046,9 @@
       "roast",
       "barbecue"
     ],
-    "image": "assets/photos/roast-chicken.jpg",
+    "image": "https://images.pexels.com/photos/16400932/pexels-photo-16400932.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/16400932/",
     "ingredients": [
       {
         "name": {
@@ -11021,7 +11175,9 @@
       "roast",
       "garlic"
     ],
-    "image": "assets/photos/roast-chicken.jpg",
+    "image": "https://images.pexels.com/photos/34305982/pexels-photo-34305982.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/34305982/",
     "ingredients": [
       {
         "name": {
@@ -11127,7 +11283,9 @@
       "pressure cooker",
       "baked"
     ],
-    "image": "assets/photos/comfort-food.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Bermuda_%28UK%29_image_number_123_Shepherds_Pie_dinner_dish_at_restaurant.jpg/960px-Bermuda_%28UK%29_image_number_123_Shepherds_Pie_dinner_dish_at_restaurant.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bermuda_%28UK%29_image_number_123_Shepherds_Pie_dinner_dish_at_restaurant.jpg",
     "ingredients": [
       {
         "name": {
@@ -11269,7 +11427,9 @@
       "curry sauce",
       "mash"
     ],
-    "image": "assets/photos/comfort-food.jpg",
+    "image": "https://images.pexels.com/photos/26571174/pexels-photo-26571174.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/26571174/",
     "ingredients": [
       {
         "name": {
@@ -11389,7 +11549,9 @@
       "orange",
       "pan-seared"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://images.pexels.com/photos/14515086/pexels-photo-14515086.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/14515086/",
     "ingredients": [
       {
         "name": {
@@ -11509,7 +11671,9 @@
       "baked",
       "cream"
     ],
-    "image": "assets/photos/comfort-food.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Flickr_-_cyclonebill_-_Salat_og_lasagne_med_laks%2C_spinat_og_kydderurtepastaplader.jpg/960px-Flickr_-_cyclonebill_-_Salat_og_lasagne_med_laks%2C_spinat_og_kydderurtepastaplader.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Salat_og_lasagne_med_laks%2C_spinat_og_kydderurtepastaplader.jpg",
     "ingredients": [
       {
         "name": {
@@ -11651,7 +11815,9 @@
       "soup",
       "cream"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Chicken_Mushroom_Soup_%288600631957%29.jpg/960px-Chicken_Mushroom_Soup_%288600631957%29.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Mushroom_Soup_(8600631957).jpg",
     "ingredients": [
       {
         "name": {
@@ -11785,7 +11951,9 @@
       "vegetables",
       "soup"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://images.pexels.com/photos/6693174/pexels-photo-6693174.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/6693174/",
     "ingredients": [
       {
         "name": {
@@ -11920,7 +12088,9 @@
       "seafood",
       "cream"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Lobster_bisque.jpg/960px-Lobster_bisque.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Lobster_bisque.jpg",
     "ingredients": [
       {
         "name": {
@@ -12062,7 +12232,9 @@
       "cream",
       "glass noodles"
     ],
-    "image": "assets/photos/korean.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Tomato_cream_sauce_on_pasta_and_chicken.jpg/960px-Tomato_cream_sauce_on_pasta_and_chicken.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Tomato_cream_sauce_on_pasta_and_chicken.jpg",
     "ingredients": [
       {
         "name": {
@@ -12217,7 +12389,9 @@
       "tofu",
       "vegetarian"
     ],
-    "image": "assets/photos/comfort-food.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Creamy_Roasted_Sprouts_and_Pasta_-_Pasta_con_coles_de_bruselas_y_salsa_de_tofu_%284653222649%29.jpg/960px-Creamy_Roasted_Sprouts_and_Pasta_-_Pasta_con_coles_de_bruselas_y_salsa_de_tofu_%284653222649%29.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File%3ACreamy_Roasted_Sprouts_and_Pasta_-_Pasta_con_coles_de_bruselas_y_salsa_de_tofu_%284653222649%29.jpg",
     "ingredients": [
       {
         "name": {
@@ -12344,7 +12518,9 @@
       "air fryer",
       "quick"
     ],
-    "image": "assets/photos/roast-chicken.jpg",
+    "image": "https://images.pexels.com/photos/6107769/pexels-photo-6107769.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/6107769/",
     "ingredients": [
       {
         "name": {
@@ -12450,7 +12626,9 @@
       "lemon",
       "quick"
     ],
-    "image": "assets/photos/italian-pasta.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Spaghetti_aglio_e_olio_KB.jpg/960px-Spaghetti_aglio_e_olio_KB.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File%3ASpaghetti_aglio_e_olio_KB.jpg",
     "ingredients": [
       {
         "name": {
@@ -12578,7 +12756,9 @@
       "rice",
       "tomato"
     ],
-    "image": "assets/photos/roast-chicken.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Mousakas.jpg/960px-Mousakas.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mousakas.jpg",
     "ingredients": [
       {
         "name": {
@@ -12726,7 +12906,9 @@
       "shrimp",
       "asparagus"
     ],
-    "image": "assets/photos/risotto.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Shrimp_risotto_at_Sea_Me_%2822180902028%29.jpg/960px-Shrimp_risotto_at_Sea_Me_%2822180902028%29.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Shrimp_risotto_at_Sea_Me_(22180902028).jpg",
     "ingredients": [
       {
         "name": {
@@ -12861,7 +13043,9 @@
       "pasta",
       "cream"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://images.pexels.com/photos/5411629/pexels-photo-5411629.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/5411629/",
     "ingredients": [
       {
         "name": {
@@ -13003,7 +13187,9 @@
       "yoghurt",
       "roast"
     ],
-    "image": "assets/photos/indian.jpg",
+    "image": "https://images.pexels.com/photos/29173111/pexels-photo-29173111.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/29173111/",
     "ingredients": [
       {
         "name": {
@@ -13151,7 +13337,9 @@
       "shrimp oil",
       "squash"
     ],
-    "image": "assets/photos/steak.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Flat_Iron_Steak_-_Flat_Iron_2025-05-12.jpg/960px-Flat_Iron_Steak_-_Flat_Iron_2025-05-12.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Flat_Iron_Steak_-_Flat_Iron_2025-05-12.jpg",
     "ingredients": [
       {
         "name": {
@@ -13279,7 +13467,9 @@
       "curry",
       "baked"
     ],
-    "image": "assets/photos/comfort-food.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Korokke_in_curry_sauce.jpg/960px-Korokke_in_curry_sauce.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Korokke_in_curry_sauce.jpg",
     "ingredients": [
       {
         "name": {
@@ -13399,7 +13589,9 @@
       "spring onion",
       "quick"
     ],
-    "image": "assets/photos/comfort-food.jpg",
+    "image": "https://images.pexels.com/photos/27238146/pexels-photo-27238146.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/27238146/",
     "ingredients": [
       {
         "name": {
@@ -13519,7 +13711,9 @@
       "pasta",
       "cream"
     ],
-    "image": "assets/photos/comfort-food.jpg",
+    "image": "https://images.pexels.com/photos/17346203/pexels-photo-17346203.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/17346203/",
     "ingredients": [
       {
         "name": {
@@ -13653,7 +13847,9 @@
       "tomato",
       "vegetarian"
     ],
-    "image": "assets/photos/risotto.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Risotto_alla_napoletana.jpg/960px-Risotto_alla_napoletana.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Risotto_alla_napoletana.jpg",
     "ingredients": [
       {
         "name": {
@@ -13787,7 +13983,9 @@
       "chicken",
       "parmesan"
     ],
-    "image": "assets/photos/risotto.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/-2020-01-16_Lemon_Chicken_Risotto_with_Parmesan%2C_Trimingham_%282%29.JPG/960px--2020-01-16_Lemon_Chicken_Risotto_with_Parmesan%2C_Trimingham_%282%29.JPG",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File%3A-2020-01-16_Lemon_Chicken_Risotto_with_Parmesan%2C_Trimingham_%282%29.JPG",
     "ingredients": [
       {
         "name": {
@@ -13921,7 +14119,9 @@
       "doenjang",
       "mushroom"
     ],
-    "image": "assets/photos/risotto.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/-2019-12-22_Mushroom_Risotto_with_onion_and_herbs_finished_with_Parmesan_and_Mushroom%2C_Trimingham.JPG/960px--2019-12-22_Mushroom_Risotto_with_onion_and_herbs_finished_with_Parmesan_and_Mushroom%2C_Trimingham.JPG",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File%3A-2019-12-22_Mushroom_Risotto_with_onion_and_herbs_finished_with_Parmesan_and_Mushroom%2C_Trimingham.JPG",
     "ingredients": [
       {
         "name": {
@@ -14055,7 +14255,9 @@
       "soup",
       "cream"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://images.pexels.com/photos/35374991/pexels-photo-35374991.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/35374991/",
     "ingredients": [
       {
         "name": {
@@ -14178,7 +14380,9 @@
       "purée",
       "variation"
     ],
-    "image": "assets/photos/comfort-food.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/2019-11-28_14_29_27_A_bowl_of_mashed_potatoes_laid_out_for_Thanksgiving_Dinner_in_the_Parkway_Village_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg/960px-2019-11-28_14_29_27_A_bowl_of_mashed_potatoes_laid_out_for_Thanksgiving_Dinner_in_the_Parkway_Village_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:2019-11-28_14_29_27_A_bowl_of_mashed_potatoes_laid_out_for_Thanksgiving_Dinner_in_the_Parkway_Village_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg",
     "ingredients": [
       {
         "name": {
@@ -14328,7 +14532,9 @@
       "fried",
       "side"
     ],
-    "image": "assets/photos/comfort-food.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Roasted_Brussels_Sprouts_with_Kumquats.jpg/960px-Roasted_Brussels_Sprouts_with_Kumquats.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Roasted_Brussels_Sprouts_with_Kumquats.jpg",
     "ingredients": [
       {
         "name": {
@@ -14434,7 +14640,9 @@
       "egg",
       "butter"
     ],
-    "image": "assets/photos/hollandaise.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Hollandaise_sauce.jpg/960px-Hollandaise_sauce.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Hollandaise_sauce.jpg",
     "ingredients": [
       {
         "name": {
@@ -14540,7 +14748,9 @@
       "oil",
       "herb"
     ],
-    "image": "assets/photos/parsley-oil.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Pistou_01.jpg/960px-Pistou_01.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pistou_01.jpg",
     "ingredients": [
       {
         "name": {
@@ -14624,7 +14834,9 @@
       "steak",
       "sauce"
     ],
-    "image": "assets/photos/steak.jpg",
+    "image": "https://images.pexels.com/photos/8753772/pexels-photo-8753772.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/8753772/",
     "ingredients": [
       {
         "name": {
@@ -14743,7 +14955,9 @@
       "marinade",
       "sauce"
     ],
-    "image": "assets/photos/bbq-sauces.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Apricot_BBQ_sauce_%2843129550532%29.jpg/960px-Apricot_BBQ_sauce_%2843129550532%29.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Apricot_BBQ_sauce_(43129550532).jpg",
     "ingredients": [
       {
         "name": {
@@ -14870,7 +15084,9 @@
       "mushroom",
       "barbecue"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://images.pexels.com/photos/9882299/pexels-photo-9882299.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/9882299/",
     "ingredients": [
       {
         "name": {
@@ -14998,7 +15214,9 @@
       "lime",
       "herbs"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://images.pexels.com/photos/31029753/pexels-photo-31029753/free-photo-of-grilled-whole-fish-served-with-fresh-vegetables.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/31029753/",
     "ingredients": [
       {
         "name": {
@@ -15132,7 +15350,9 @@
       "yoghurt",
       "drink"
     ],
-    "image": "assets/photos/mango-lassi.jpg",
+    "image": "https://images.pexels.com/photos/20177321/pexels-photo-20177321/free-photo-of-glass-of-cocktail-with-mango.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/20177321/",
     "ingredients": [
       {
         "name": {
@@ -15230,7 +15450,9 @@
       "dessert",
       "no-bake"
     ],
-    "image": "assets/photos/dessert.jpg",
+    "image": "https://images.pexels.com/photos/13826798/pexels-photo-13826798.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/13826798/",
     "ingredients": [
       {
         "name": {
@@ -15351,7 +15573,9 @@
       "soup",
       "tsuyu"
     ],
-    "image": "assets/photos/noodles.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Kakeudon.jpg/960px-Kakeudon.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Kakeudon.jpg",
     "ingredients": [
       {
         "name": {
@@ -15472,7 +15696,9 @@
       "pasta",
       "tomato"
     ],
-    "image": "assets/photos/italian-pasta.jpg",
+    "image": "https://images.pexels.com/photos/8916081/pexels-photo-8916081.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/8916081/",
     "ingredients": [
       {
         "name": {
@@ -15627,7 +15853,9 @@
       "soup",
       "cream"
     ],
-    "image": "assets/photos/soup.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Cream_of_potato_soup_%281%29.jpg/960px-Cream_of_potato_soup_%281%29.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Cream_of_potato_soup_%281%29.jpg",
     "ingredients": [
       {
         "name": {
@@ -15755,7 +15983,9 @@
       "glass noodles",
       "one-pot"
     ],
-    "image": "assets/photos/noodles.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Chicken_wings_in_sweet_variety.jpg/960px-Chicken_wings_in_sweet_variety.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File%3AChicken_wings_in_sweet_variety.jpg",
     "ingredients": [
       {
         "name": {
@@ -15947,7 +16177,9 @@
       "garlic",
       "rice"
     ],
-    "image": "assets/photos/roast-chicken.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Chicken_wings_with_honey-garlic_sauce.jpg/960px-Chicken_wings_with_honey-garlic_sauce.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_wings_with_honey-garlic_sauce.jpg",
     "ingredients": [
       {
         "name": {
@@ -16098,7 +16330,9 @@
       "prawns",
       "comfort food"
     ],
-    "image": "assets/photos/irish-seafood-chowder.jpg",
+    "image": "https://images.pexels.com/photos/16357830/pexels-photo-16357830/free-photo-of-a-soup-with-mussels-and-shrimps.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/16357830/",
     "ingredients": [
       {
         "name": {
@@ -16330,7 +16564,9 @@
       "lemon",
       "main"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Felchen_Saibling_Kretzer_Filet.JPG/960px-Felchen_Saibling_Kretzer_Filet.JPG",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File%3AFelchen_Saibling_Kretzer_Filet.JPG",
     "ingredients": [
       {
         "name": {
@@ -16461,7 +16697,9 @@
       "garlic",
       "side"
     ],
-    "image": "assets/photos/comfort-food.jpg",
+    "image": "https://images.pexels.com/photos/8299597/pexels-photo-8299597.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/8299597/",
     "ingredients": [
       {
         "name": {
@@ -16570,7 +16808,9 @@
       "vegetable",
       "side"
     ],
-    "image": "assets/photos/comfort-food.jpg",
+    "image": "https://images.pexels.com/photos/6546434/pexels-photo-6546434.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/6546434/",
     "ingredients": [
       {
         "name": {
@@ -16672,7 +16912,9 @@
       "izakaya",
       "seafood"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Pulpo_con_cachelos.JPG/960px-Pulpo_con_cachelos.JPG",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pulpo_con_cachelos.JPG",
     "ingredients": [
       {
         "name": {
@@ -16818,7 +17060,9 @@
       "soup",
       "vegetarian"
     ],
-    "image": "assets/photos/noodles.jpg",
+    "image": "https://images.pexels.com/photos/31286787/pexels-photo-31286787/free-photo-of-delicious-udon-noodles-in-black-bowl.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/31286787/",
     "ingredients": [
       {
         "name": {
@@ -16971,7 +17215,9 @@
       "shiitake",
       "steamed"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Chawan-mushi.JPG/960px-Chawan-mushi.JPG",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/Category:Chawanmushi",
     "ingredients": [
       {
         "name": {
@@ -17109,7 +17355,9 @@
       "fusion",
       "quick"
     ],
-    "image": "assets/photos/noodles.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Beef_and_Macaroni_in_Tomato_Soup_at_Kowloon_Cafe%2C_New_Gate%2C_Beijing_%2820200604153834%29.jpg/960px-Beef_and_Macaroni_in_Tomato_Soup_at_Kowloon_Cafe%2C_New_Gate%2C_Beijing_%2820200604153834%29.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Beef_and_Macaroni_in_Tomato_Soup_at_Kowloon_Cafe%2C_New_Gate%2C_Beijing_%2820200604153834%29.jpg",
     "ingredients": [
       {
         "name": {
@@ -17362,7 +17610,9 @@
       "scallion",
       "one-pot"
     ],
-    "image": "assets/photos/noodles.jpg",
+    "image": "https://images.pexels.com/photos/16444394/pexels-photo-16444394.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/16444394/",
     "ingredients": [
       {
         "name": {
@@ -17556,7 +17806,9 @@
       "one-pot",
       "light"
     ],
-    "image": "assets/photos/noodles.jpg",
+    "image": "https://images.pexels.com/photos/4518688/pexels-photo-4518688.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "imageSource": "Pexels",
+    "imageSourceUrl": "https://www.pexels.com/photo/4518688/",
     "ingredients": [
       {
         "name": {
@@ -17772,7 +18024,9 @@
       "tomato",
       "cream cheese"
     ],
-    "image": "assets/photos/seafood.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Liat_Portal_for_Foodie_Disorder_-_Creamy_Tomato_Seafood_Pasta.jpg/960px-Liat_Portal_for_Foodie_Disorder_-_Creamy_Tomato_Seafood_Pasta.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Creamy_Tomato_Seafood_Pasta.jpg",
     "ingredients": [
       {
         "name": {
@@ -17959,6 +18213,9 @@
       "Instant Pot",
       "dakhanmari"
     ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Korean_cuisine-Dak_hanmari-02.jpg/960px-Korean_cuisine-Dak_hanmari-02.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Dak-hanmari",
     "ingredients": [
       {
         "name": {
@@ -18180,6 +18437,9 @@
       "instant pot",
       "rice"
     ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Korean_braised_beef_short_ribs-Galbijjim-02.jpg/960px-Korean_braised_beef_short_ribs-Galbijjim-02.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_braised_beef_short_ribs-Galbijjim-02.jpg",
     "ingredients": [
       {
         "name": {
@@ -18381,6 +18641,9 @@
       "rice",
       "Portuguese sauce"
     ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/HK_lunch_%E5%A4%A7%E5%AE%B6%E6%A8%82_Coral_de_Cafe_%E8%91%A1%E5%9C%8B%E9%9B%9E%E9%A3%AF_Portuguese_sauce_Chicken_Rice_June-2012.JPG/960px-HK_lunch_%E5%A4%A7%E5%AE%B6%E6%A8%82_Coral_de_Cafe_%E8%91%A1%E5%9C%8B%E9%9B%9E%E9%A3%AF_Portuguese_sauce_Chicken_Rice_June-2012.JPG",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:HK_lunch_%E5%A4%A7%E5%AE%B6%E6%A8%82_Coral_de_Cafe_%E8%91%A1%E5%9C%8B%E9%9B%9E%E9%A3%AF_Portuguese_sauce_Chicken_Rice_June-2012.JPG",
     "ingredients": [
       {
         "name": {
@@ -18617,6 +18880,9 @@
       "tortilla",
       "vegetarian"
     ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Detalle_de_su_famosa_Tortilla_de_Patatas.jpg/960px-Detalle_de_su_famosa_Tortilla_de_Patatas.jpg",
+    "imageSource": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Detalle_de_su_famosa_Tortilla_de_Patatas.jpg",
     "ingredients": [
       {
         "name": {
